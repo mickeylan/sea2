@@ -1,0 +1,7 @@
+{
+  "name": "Sea2.Engine",
+  "rootNamespace": "Sea2.Engine",
+  "references": [],
+  "autoReferenced": true,
+  "noEngineReferences": true
+}
