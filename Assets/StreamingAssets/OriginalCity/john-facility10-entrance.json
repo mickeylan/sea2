@@ -1,0 +1,44 @@
+{
+  "bytes": 2123,
+  "sha256": "3bb663ca14eec86d014cc008e2ad283e73c84a5b707e614bec75332b61aadedd",
+  "glyphs": 62,
+  "records": [
+    {
+      "id": 89,
+      "pointer": "00001f0d",
+      "offset": 7949,
+      "raw": "246e945593ec8131948092fbaab9974a92a6a2598138"
+    },
+    {
+      "id": 90,
+      "pointer": "00001f24",
+      "offset": 7972,
+      "raw": "8162a1889549a07793859df381630a98b89ad48131246e945593ec8131247392fbaab99b3494b392a89a6d93a99c8d9bbfa2598138"
+    },
+    {
+      "id": 91,
+      "pointer": "00001f5a",
+      "offset": 8026,
+      "raw": "92e181319b34937499659d43aaec94a3813195bb92b395f394b39c8d9bbfa38faed28134"
+    },
+    {
+      "id": 92,
+      "pointer": "00001f7f",
+      "offset": 8063,
+      "raw": "96a6a4d1813195bb996e969595c594b3a38faed297fa9371935997fa8134a6b481319bf7ad6195c58134"
+    },
+    {
+      "id": 93,
+      "pointer": "00001faa",
+      "offset": 8106,
+      "raw": "9d558131a2989cc3969592a681319db692fbaab9974a969597fa99a79542945593ec93de95c59dbf96d08139"
+    },
+    {
+      "id": 94,
+      "pointer": "00001fd7",
+      "offset": 8151,
+      "raw": "996ea259813193859df392ca92a88131967795bb9ff294809b3492a68134"
+    }
+  ],
+  "scope": "Only referenced59..5E; not later scripts or KAO"
+}

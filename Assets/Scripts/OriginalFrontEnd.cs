@@ -132,6 +132,32 @@ namespace Sea2.Prototype
         }
     }
 
+    public enum NewGameInitializationState { Uninitialized }
+
+    // Selection/naming handoff only, NOT a runtime character or a started voyage.
+    // Deliberately carries no template attributes, location, calendar or world.
+    public sealed class NewGameRequest
+    {
+        public readonly int CharacterSlot;
+        public readonly string GivenName, Surname;
+        public string FullName { get { return GivenName + OriginalFrontEnd.SimplifiedNameSeparator + Surname; } }
+        public NewGameInitializationState InitializationState
+        { get { return NewGameInitializationState.Uninitialized; } }
+
+        public NewGameRequest(int characterSlot, ManualNameEntry acceptedName)
+        {
+            if (characterSlot < 0 || characterSlot >= OriginalFrontEnd.CharacterCount)
+                throw new ArgumentOutOfRangeException("characterSlot");
+            if (acceptedName == null) throw new ArgumentNullException("acceptedName");
+            if (!acceptedName.Accepted)
+                throw new ArgumentException("Final name confirmation is required.", "acceptedName");
+            // FullName comes from the reviewed snapshot, never the mutable draft.
+            string[] parts = acceptedName.FullName.Split(
+                new[] { OriginalFrontEnd.SimplifiedNameSeparator }, StringSplitOptions.None);
+            CharacterSlot = characterSlot; GivenName = parts[0]; Surname = parts[1];
+        }
+    }
+
     public static class OriginalFrontEnd
     {
         public const string Continue = "original.menu.continue";

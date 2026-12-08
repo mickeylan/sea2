@@ -1,0 +1,57 @@
+{
+  "schema": "john-ordinary-slot1-visual-v1",
+  "scope": "visual prerequisite only; not facility admission",
+  "localEvidenceInputs": [
+    {
+      "path": "Builds/OrdinarySlot1GreetingEvidence/GRAPH7.indices",
+      "sha256": "2489123a423f2c0c05dfd32c2b02442923abe0c5cf722000a64028f688a8467f"
+    },
+    {
+      "path": "Builds/OrdinarySlot1GreetingEvidence/MSG0012.raw",
+      "sha256": "0ed95bf6ecb0e3129761d4dbe19f5d9af89807a8a6a6b24434ce56cc6394c725"
+    },
+    {
+      "path": "Builds/OrdinarySlot1GreetingEvidence/manifest.json",
+      "sha256": "3e059577d8bf5ed6bea612c0de0182d2f6e3e06a6780912b989ee57ee070cc3b"
+    }
+  ],
+  "picture": {
+    "x": 104,
+    "y": 56,
+    "width": 136,
+    "height": 112,
+    "sha256": "2489123a423f2c0c05dfd32c2b02442923abe0c5cf722000a64028f688a8467f"
+  },
+  "message": {
+    "id": 12,
+    "formattedRawHex": "969592a68131945593ec9aae81390a9f7196a297fa9b9796ea9cd798fd92e1a9e2813400",
+    "sha256": "f37e3f70fdd5cbb2c87dd62caf59015200c2998cef7dd66a31c21e0de5b33dec",
+    "substitutionRawHex": "9b9796ea9cd700",
+    "newlinePitchPixels": 24,
+    "acknowledgement": false
+  },
+  "glyphSource": "original 1.PAT glyph bytes transcribed in local evidence manifest",
+  "glyphCodes": [
+    "8131",
+    "8134",
+    "8139",
+    "92a6",
+    "92e1",
+    "93ec",
+    "9455",
+    "9695",
+    "96a2",
+    "96ea",
+    "97fa",
+    "98fd",
+    "9aae",
+    "9b97",
+    "9cd7",
+    "9f71",
+    "a9e2"
+  ],
+  "bank": {
+    "bytes": 15794,
+    "sha256": "f7ed1da4431a60f52aea3e92ce4784ff46c71ff974f60085fb673410e01b705b"
+  }
+}

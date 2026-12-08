@@ -1,0 +1,107 @@
+{
+  "format": "sea2.opening.assets.v1",
+  "language": "zh-Hant-original",
+  "audio": {
+    "id": "opening.music.main",
+    "loop": false,
+    "control": "source-conditioned register timeline including original repeat-disable and driver fade/stop",
+    "frames": 8063155,
+    "sampleRate": 48000
+  },
+  "limitations": [
+    "conditional timing; not original runtime lifetime certification",
+    "Simplified conversion deferred"
+  ],
+  "assets": [
+    {
+      "id": "opening.pictures",
+      "file": "opening-picture-bank.bytes",
+      "bytes": 3226492,
+      "sha256": "fa858eea624cd3a634b71686a342d720f105ff6132b50a1c03602eaa8bf7d016"
+    },
+    {
+      "id": "opening.text.original",
+      "file": "opening-text.bytes",
+      "bytes": 174217,
+      "sha256": "bb08289b3fb1e823c45a3b1a69f08f238236308df1965fe31ab1fd7aef9dcbdf"
+    },
+    {
+      "id": "opening.cb1.scroll",
+      "file": "opening-era-scroll-timeline.bytes",
+      "bytes": 6008,
+      "sha256": "12a4020523975bad7b3805b83b83831c2bb9b7bc10c06f1a7e7095b5305c413e"
+    },
+    {
+      "id": "opening.cb1.ending",
+      "file": "opening-cb1-ending.bytes",
+      "bytes": 81932,
+      "sha256": "1487d207a0f3c385a73428c6e9b578a14a76ef0edfa17f51550fd8dc987ce8e2"
+    },
+    {
+      "id": "opening.cb2",
+      "file": "opening-era-page-timeline.bytes",
+      "bytes": 6120,
+      "sha256": "15ff03c1c7d413414117381f87f72187d8b6a95090839c1e129a769ea56ed81f"
+    },
+    {
+      "id": "opening.cb3",
+      "file": "opening-character0-timeline.bytes",
+      "bytes": 7192,
+      "sha256": "cb1d4a6552278653f4e3264c6d7dc736aa916293c3d12784b871a89a692753b1"
+    },
+    {
+      "id": "opening.cb4",
+      "file": "opening-character1-timeline.bytes",
+      "bytes": 8296,
+      "sha256": "e6688ab156ec4bf1994d07f38a871bad5a3f0fbf1aeee74ed315afa31d3e11d2"
+    },
+    {
+      "id": "opening.cb5",
+      "file": "opening-character2-timeline.bytes",
+      "bytes": 7564,
+      "sha256": "45febcd49bc97d17aa8b3b2d216174aecf88c9643d83c6eab8369d7a685d0077"
+    },
+    {
+      "id": "opening.cb6",
+      "file": "opening-character3-timeline.bytes",
+      "bytes": 8530,
+      "sha256": "58fc100abd7b1fcf67bb589352ff0b5dc21dce991900018aab732290a9bdc630"
+    },
+    {
+      "id": "opening.cb7",
+      "file": "opening-character4-timeline.bytes",
+      "bytes": 9274,
+      "sha256": "7eeb834134dfad360337ee487bd1a8853af64ca86706cc092e32cac419cf9eb9"
+    },
+    {
+      "id": "opening.cb8",
+      "file": "opening-scene8-timeline.bytes",
+      "bytes": 7424,
+      "sha256": "5b50ecda133818ef5f08a50838bf5a885949f346e7984fc4d223aa4cf158574e"
+    },
+    {
+      "id": "opening.cb9",
+      "file": "opening-scene9-timeline.bytes",
+      "bytes": 4304,
+      "sha256": "2d269c1981e5ef1788e21e4a85097923df322cc7384e38def600dc79e31ed789"
+    },
+    {
+      "id": "opening.cb10",
+      "file": "opening-scene10-timeline.bytes",
+      "bytes": 8464,
+      "sha256": "83d6978c6e1130c546cbb26618c97ed5940b295c1a921b9f403fcd3fcbaab75c"
+    },
+    {
+      "id": "opening.cb11",
+      "file": "opening-scene11-timeline.bytes",
+      "bytes": 6736,
+      "sha256": "f6b86fbe65ade34ed1aa56b3f00c1fa31fbd6fc87056829dbec3cf6e1a6337bb"
+    },
+    {
+      "id": "opening.music.main",
+      "file": "opening-scene-lifetime-conditional-ym3812.wav",
+      "bytes": 16126354,
+      "sha256": "aa5070a99366caf5c614ba80a5c6b6c478fb47bebf48dfffd64c9235527a840b"
+    }
+  ]
+}

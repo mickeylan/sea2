@@ -12,6 +12,14 @@ namespace Sea2.Prototype
     {
         private readonly VoyageModel model = new VoyageModel();
         private readonly UiText text = new UiText();
+        // Proven successful CRT/resource/menu lifecycle: same owner through
+        // modern logical polls, original initialization and ordinary NPC updates.
+        // Modern naming is authorized; this does not reproduce original CPU Hz.
+        private static readonly JohnRandomTimeline inputRandom=JohnRandomTimeline.AtPostCrt();
+        private readonly JohnMenuInputPoll inputPoll=new JohnMenuInputPoll();
+        public long CoveredInputDraws { get { return inputRandom.DrawCount; } }
+        public uint CoveredInputRandomState { get { return inputRandom.State; } }
+        internal JohnRandomTimeline CareerRandom { get { return inputRandom; } }
         private readonly List<UnityEngine.Object> owned = new List<UnityEngine.Object>();
         private readonly List<GameObject> occupants = new List<GameObject>();
         private Camera view;
@@ -21,10 +29,14 @@ namespace Sea2.Prototype
         private Texture2D originalSelection, originalMenuFrame, originalSelectionCursor;
         private Texture2D originalDetailsFrame, originalDetailsPortraits;
         private Texture2D originalConfirmationFrame, originalConfirmationChoices;
+        private readonly Texture2D[] selectedConfirmationChoices=new Texture2D[2];
         private bool detailConfirmation;
         private int confirmationIndex;
+        private readonly ConfirmationKeyboard modernConfirmation=new ConfirmationKeyboard();
         private readonly string[] sessionNames = new string[OriginalFrontEnd.CharacterCount];
         private ManualNameEntry nameEntry;
+        // Selection handoff only; original runtime initialization is not yet supplied.
+        public NewGameRequest PendingNewGame { get; private set; }
         private bool renameInvalid, focusName;
         private int lastCompositionFrame = -10, manualActionFrame = -10;
         private IMECompositionMode previousImeMode;
@@ -36,6 +48,8 @@ namespace Sea2.Prototype
         private string lastInputState;
         private enum FrontScreen { Menu, Characters, Details, Exit, Harbor }
         private FrontScreen front;
+        // Music ownership follows the actual visible frontend, not a timer.
+        public bool TitleMusicRequested { get { return isActiveAndEnabled && front!=FrontScreen.Harbor; } }
         private int menuIndex, characterIndex;
         private string frontMessage;
 
@@ -74,6 +88,7 @@ namespace Sea2.Prototype
             originalDetailsPortraits = LoadOriginalTexture("DetailsPortraits", 384, 80);
             originalConfirmationFrame = LoadOriginalTexture("ConfirmationFrame", 192, 48);
             originalConfirmationChoices = LoadOriginalTexture("ConfirmationChoices", 144, 56);
+            BuildConfirmationSelectionTextures();
             RefreshView();
             string[] args = Environment.GetCommandLineArgs();
             inputTrace = Array.IndexOf(args, "-sea2InputTrace") >= 0;
@@ -100,6 +115,29 @@ namespace Sea2.Prototype
             texture.filterMode = FilterMode.Point;
             texture.wrapMode = TextureWrapMode.Clamp;
             return texture;
+        }
+
+        private void BuildConfirmationSelectionTextures()
+        {
+            byte[] png=Resources.Load<TextAsset>("OriginalUi/ConfirmationChoices").bytes,palette=null;
+            for(int at=8;at+12<=png.Length;)
+            {
+                long length=((long)png[at]<<24)|((long)png[at+1]<<16)|((long)png[at+2]<<8)|png[at+3];
+                if(length>png.Length-at-12)throw new System.IO.InvalidDataException("Choice PNG chunk extent");
+                if(png[at+4]==80&&png[at+5]==76&&png[at+6]==84&&png[at+7]==69)
+                {if(length!=48||palette!=null)throw new System.IO.InvalidDataException("Choice source palette");palette=new byte[48];Array.Copy(png,at+8,palette,0,48);}
+                at+=12+(int)length;
+            }
+            if(palette==null)throw new System.IO.InvalidDataException("Choice PNG missing source palette");
+            Color32[] source=originalConfirmationChoices.GetPixels32();byte[] raw=new byte[source.Length*4];
+            for(int i=0;i<source.Length;i++){raw[i*4]=source[i].r;raw[i*4+1]=source[i].g;raw[i*4+2]=source[i].b;raw[i*4+3]=source[i].a;}
+            for(int selection=0;selection<2;selection++)
+            {
+                byte[] selected=OriginalConfirmationSelection.Apply(raw,palette,selection);
+                var texture=new Texture2D(144,56,TextureFormat.RGBA32,false);owned.Add(texture);
+                texture.LoadRawTextureData(selected);texture.Apply(false,false);texture.filterMode=FilterMode.Point;texture.wrapMode=TextureWrapMode.Clamp;
+                selectedConfirmationChoices[selection]=texture;
+            }
         }
 
         private SpriteRenderer MakeSprite(string name, Sprite sprite, int order)
@@ -184,6 +222,15 @@ namespace Sea2.Prototype
             return FromTexture(texture);
         }
 
+        // Translated original menu byte: Space aliases Enter; never applied to
+        // manual naming/IME, where a space is text rather than confirmation.
+        public bool FrontKey(int ascii)
+        {
+            if(!enabled || nameEntry!=null || front==FrontScreen.Harbor)return false;
+            if(ascii==32)ascii=13;
+            if(ascii!=13)return false;
+            ActivateFront();return true;
+        }
         private void Update()
         {
             if (smoke) return;
@@ -193,14 +240,31 @@ namespace Sea2.Prototype
                 // Text editing/IME never drives menu navigation or world movement.
                 return;
             }
+            // One modern logical input poll, not a claim of original CPU Hz.
+            // Mouse held-inner iterations do not cross13D90 again; OnGUI renders
+            // and modern manual naming do not consume this source menu draw.
+            if (front==FrontScreen.Menu || front==FrontScreen.Characters || (front==FrontScreen.Details && detailConfirmation))
+                inputPoll.Step(inputRandom,Input.GetMouseButton(0),Input.GetMouseButtonDown(0));
             if (inputTrace && Input.anyKeyDown)
                 Debug.Log("Sea2 input: frame=" + Time.frameCount + ";enter=" + Input.GetKeyDown(KeyCode.Return)
                     + ";escape=" + Input.GetKeyDown(KeyCode.Escape) + ";e=" + Input.GetKeyDown(KeyCode.E)
                     + ";w=" + Input.GetKeyDown(KeyCode.W) + ";mouse=" + Input.GetMouseButtonDown(0));
             if (front != FrontScreen.Harbor)
             {
+                if(front==FrontScreen.Exit)
+                {
+                    if(Input.GetKeyDown(KeyCode.LeftArrow)||Input.GetKeyDown(KeyCode.RightArrow)||Input.GetKeyDown(KeyCode.UpArrow)||Input.GetKeyDown(KeyCode.DownArrow)||Input.GetKeyDown(KeyCode.Tab))modernConfirmation.Key(9);
+                    bool? answer=null;
+                    if(Input.GetKeyDown(KeyCode.Return)||Input.GetKeyDown(KeyCode.KeypadEnter)||Input.GetKeyDown(KeyCode.Space))answer=modernConfirmation.Key(13);
+                    else if(Input.GetKeyDown(KeyCode.Escape)||Input.GetKeyDown(KeyCode.N))answer=false;
+                    else if(Input.GetKeyDown(KeyCode.Y))answer=true;
+                    if(answer.HasValue){if(answer.Value)ActivateFront();else BackFromFront();}
+                    return;
+                }
+                if(detailConfirmation && (Input.GetKeyDown(KeyCode.Y)||Input.GetKeyDown(KeyCode.N)))
+                {ResolveDetailConfirmation(Input.GetKeyDown(KeyCode.Y));return;}
                 if (Input.GetKeyDown(KeyCode.Escape)) BackFromFront();
-                else if (Input.GetKeyDown(KeyCode.Return)) ActivateFront();
+                else if (Input.GetKeyDown(KeyCode.Return)||Input.GetKeyDown(KeyCode.KeypadEnter)||Input.GetKeyDown(KeyCode.Space)) FrontKey(13);
                 else if (Input.GetKeyDown(KeyCode.UpArrow) || Input.GetKeyDown(KeyCode.LeftArrow)) ChangeFrontIndex(-1);
                 else if (Input.GetKeyDown(KeyCode.DownArrow) || Input.GetKeyDown(KeyCode.RightArrow)) ChangeFrontIndex(1);
                 return;
@@ -312,6 +376,8 @@ namespace Sea2.Prototype
 
         private void ActivateFront()
         {
+            if(Array.IndexOf(Environment.GetCommandLineArgs(),"-titleMusicTest")>=0)
+                Debug.Log("TITLE_TEST_ACTIVATE front="+front+" row="+menuIndex+" event="+(Event.current==null?"none":Event.current.type.ToString())+" stack="+Environment.StackTrace);
             if (nameEntry != null) return;
             frontMessage = null;
             if (front == FrontScreen.Menu)
@@ -319,7 +385,7 @@ namespace Sea2.Prototype
                 if (menuIndex == 0) frontMessage = TextIds.UnimplementedLoad;
                 else if (menuIndex == 1) front = FrontScreen.Characters;
                 else if (menuIndex == 2) frontMessage = TextIds.UnimplementedSettings;
-                else front = FrontScreen.Exit;
+                else {front = FrontScreen.Exit;modernConfirmation.Reset();}
             }
             else if (front == FrontScreen.Characters)
             {
@@ -350,6 +416,7 @@ namespace Sea2.Prototype
             detailConfirmation = false;
             if (accepted)
             {
+                PendingNewGame = null;
                 nameEntry = new ManualNameEntry(CurrentCharacterName());
                 renameInvalid = false; focusName = true; lastCompositionFrame = -10;
                 manualActionFrame = Time.frameCount;
@@ -369,6 +436,7 @@ namespace Sea2.Prototype
         {
             if (nameEntry == null || nameEntry.Reviewing) return;
             renameInvalid = !nameEntry.TryReview();
+            modernConfirmation.Reset();
             manualActionFrame = Time.frameCount;
         }
 
@@ -378,16 +446,20 @@ namespace Sea2.Prototype
             if (accepted)
             {
                 if (!nameEntry.Confirm()) return;
-                sessionNames[characterIndex] = nameEntry.FullName;
+                PendingNewGame = new NewGameRequest(characterIndex, nameEntry);
+                sessionNames[characterIndex] = PendingNewGame.FullName;
                 frontMessage = TextIds.NewGamePending;
             }
             else
             {
+                PendingNewGame = null;
                 nameEntry.Cancel(); frontMessage = null;
                 front = FrontScreen.Characters;
             }
             nameEntry = null;
             Input.imeCompositionMode = previousImeMode;
+            if(accepted && PendingNewGame != null && PendingNewGame.CharacterSlot == 0)
+                OriginalJohnCityPlayer.Begin(PendingNewGame, this);
         }
 
         private void DrawManualName()
@@ -400,11 +472,15 @@ namespace Sea2.Prototype
             {
                 if (e.keyCode == KeyCode.Escape)
                 { ResolveManualName(false); e.Use(); return; }
-                if (e.keyCode == KeyCode.Return || e.keyCode == KeyCode.KeypadEnter)
+                if(nameEntry.Reviewing && (e.keyCode==KeyCode.LeftArrow||e.keyCode==KeyCode.RightArrow||e.keyCode==KeyCode.UpArrow||e.keyCode==KeyCode.DownArrow||e.keyCode==KeyCode.Tab))
+                {if(Input.GetKeyDown(e.keyCode))modernConfirmation.Key(9);e.Use();return;}
+                if(nameEntry.Reviewing && (e.keyCode==KeyCode.Y||e.keyCode==KeyCode.N))
+                {if(Input.GetKeyDown(e.keyCode))ResolveManualName(e.keyCode==KeyCode.Y);e.Use();return;}
+                if (e.keyCode == KeyCode.Return || e.keyCode == KeyCode.KeypadEnter || (nameEntry.Reviewing && e.keyCode == KeyCode.Space))
                 {
                     // Ignore opening-frame propagation and OS auto-repeat.
                     if (Time.frameCount > manualActionFrame && Input.GetKeyDown(e.keyCode))
-                    { if (nameEntry.Reviewing) ResolveManualName(true); else ReviewManualName(); }
+                    { if (nameEntry.Reviewing) ResolveManualName(modernConfirmation.YesSelected); else ReviewManualName(); }
                     e.Use(); return;
                 }
             }
@@ -429,9 +505,9 @@ namespace Sea2.Prototype
             }
             GUI.Label(new Rect(340, 375, 600, 110), text.Get(renameInvalid ? TextIds.RenameInvalid : TextIds.RenameHelp), label);
             GUI.enabled = !composition && Time.frameCount > manualActionFrame;
-            if (GUI.Button(new Rect(340, 510, 260, 52), text.Get(TextIds.Confirm), button))
+            if (GUI.Button(new Rect(340, 510, 260, 52), (nameEntry.Reviewing&&modernConfirmation.YesSelected?"> ":"")+text.Get(TextIds.Confirm), button))
             { if (nameEntry.Reviewing) ResolveManualName(true); else ReviewManualName(); }
-            if (GUI.Button(new Rect(660, 510, 260, 52), text.Get(TextIds.Cancel), button)) ResolveManualName(false);
+            if (GUI.Button(new Rect(660, 510, 260, 52), (nameEntry.Reviewing&&!modernConfirmation.YesSelected?"> ":"")+text.Get(TextIds.Cancel), button)) ResolveManualName(false);
             GUI.enabled = true;
         }
 
@@ -451,11 +527,13 @@ namespace Sea2.Prototype
 
         private static Matrix4x4 OriginalCanvasMatrix()
         {
-            float scale = Mathf.Min(Screen.width / 640f, Screen.height / 400f);
-            if (scale >= 1) scale = Mathf.Floor(scale);
-            // Logical source canvas, not a claim about original CRT aspect.
-            return Matrix4x4.TRS(new Vector3(Mathf.Floor((Screen.width - 640 * scale) / 2),
-                Mathf.Floor((Screen.height - 400 * scale) / 2), 0), Quaternion.identity,
+            // 640x400 is the original menu's logical coordinate space, not a
+            // fixed window/output texture requirement. Share presentation policy
+            // with the city and inverse input mapping for HD-sized windows.
+            var viewport = new GameViewport(Screen.width, Screen.height, 640, 400, true);
+            float scale = (float)viewport.Scale;
+            return Matrix4x4.TRS(new Vector3(Mathf.Floor((float)viewport.X),
+                Mathf.Floor((float)viewport.Y), 0), Quaternion.identity,
                 new Vector3(scale, scale, 1));
         }
 
@@ -617,8 +695,9 @@ namespace Sea2.Prototype
             int y = OriginalFrontEnd.ConfirmationY(characterIndex);
             GUI.DrawTexture(new Rect(320, y, 192, 48), originalConfirmationFrame, ScaleMode.StretchToFill, false);
             DrawDetailCells(text.Get(OriginalFrontEnd.ConfirmPromptText.Id), 42, y + 16);
-            GUI.DrawTexture(new Rect(368, y + 40, 144, 56), originalConfirmationChoices, ScaleMode.StretchToFill, false);
-            // Only invisible original hit rectangles. No guessed highlight art.
+            GUI.DrawTexture(new Rect(368, y + 40, 144, 56), selectedConfirmationChoices[confirmationIndex], ScaleMode.StretchToFill, false);
+            // Source48x20 palette-XOR7 highlight now follows keyboard selection;
+            // hit rectangles and bitmap positions remain the original ones.
             for (int i = 0; i < 2; i++)
                 if (GUI.Button(OriginalConfirmationChoice(characterIndex, i), GUIContent.none, GUIStyle.none))
                 {
@@ -640,8 +719,8 @@ namespace Sea2.Prototype
             else if (front == FrontScreen.Exit)
             {
                 GUI.Label(new Rect(380, 245, 520, 70), text.Get(TextIds.ExitConfirm), heading);
-                if (GUI.Button(new Rect(380, 360, 230, 60), text.Get(TextIds.Confirm), button)) ActivateFront();
-                if (GUI.Button(new Rect(670, 360, 230, 60), text.Get(TextIds.Cancel), button)) BackFromFront();
+                if (GUI.Button(new Rect(380, 360, 230, 60), (modernConfirmation.YesSelected?"> ":"")+text.Get(TextIds.Confirm), button)) ActivateFront();
+                if (GUI.Button(new Rect(670, 360, 230, 60), (!modernConfirmation.YesSelected?"> ":"")+text.Get(TextIds.Cancel), button)) BackFromFront();
             }
             else
             {
@@ -905,6 +984,13 @@ namespace Sea2.Prototype
             Require(nameEntry == null && CurrentCharacterName() == "海风·远航" && front == FrontScreen.Details
                 && frontMessage == TextIds.NewGamePending && model.Supply == 0 && model.Day == 1,
                 "accepted manual name retained once,not world initialization");
+            Require(PendingNewGame != null && PendingNewGame.CharacterSlot == 0
+                && PendingNewGame.FullName == CurrentCharacterName()
+                && PendingNewGame.InitializationState == NewGameInitializationState.Uninitialized,
+                "confirmed John selection creates uninitialized immutable handoff");
+            NewGameRequest confirmedRequest = PendingNewGame;
+            ResolveManualName(true);
+            Require(object.ReferenceEquals(confirmedRequest, PendingNewGame), "duplicate confirm cannot replace handoff");
             Require(OriginalFrontEnd.Character(0).Name.Simplified == "约翰·法雷尔" && sessionNames[1] == null,
                 "custom name isolated from source templates and other slots");
             yield return Capture(directory, "manual-name-saved");

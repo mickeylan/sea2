@@ -1,0 +1,123 @@
+{
+  "bytes": 2254,
+  "sha256": "ccb27ab918e90b24163618876b16c51a2450b894703e457ecaad22b9ae756142",
+  "glyphs": 66,
+  "actors": [
+    79,
+    85,
+    86,
+    91,
+    94,
+    113
+  ],
+  "records": [
+    {
+      "kind": 0,
+      "id": 47,
+      "offset": 2950,
+      "raw": "a4d69f719ab5a0aa97fa257394b3a99ca84da2598138"
+    },
+    {
+      "kind": 0,
+      "id": 570,
+      "offset": 16216,
+      "raw": "a2989cc3969592a681312573a0aa94b39ab593b4257397fa9bbf9add93dea1e6a18295f39688a28d8134"
+    },
+    {
+      "kind": 0,
+      "id": 571,
+      "offset": 16259,
+      "raw": "2573a0aa95f394b39490937193598134"
+    },
+    {
+      "kind": 1,
+      "id": 0,
+      "offset": 275112,
+      "raw": "967aa07693da"
+    },
+    {
+      "kind": 1,
+      "id": 1,
+      "offset": 275134,
+      "raw": "a26ea5c3a580"
+    },
+    {
+      "kind": 1,
+      "id": 2,
+      "offset": 275156,
+      "raw": "9444a07696db9fde"
+    },
+    {
+      "kind": 1,
+      "id": 3,
+      "offset": 275178,
+      "raw": "9351a26ea1ed9c66"
+    },
+    {
+      "kind": 1,
+      "id": 4,
+      "offset": 275200,
+      "raw": "9880a580934594d5"
+    },
+    {
+      "kind": 1,
+      "id": 5,
+      "offset": 275222,
+      "raw": "99f293c6a076"
+    },
+    {
+      "kind": 1,
+      "id": 6,
+      "offset": 275244,
+      "raw": "93ea9abd94e8968a"
+    },
+    {
+      "kind": 1,
+      "id": 7,
+      "offset": 275266,
+      "raw": "9ceaab70"
+    },
+    {
+      "kind": 2,
+      "id": 79,
+      "offset": 259457,
+      "raw": "a474a076"
+    },
+    {
+      "kind": 2,
+      "id": 85,
+      "offset": 259757,
+      "raw": "a183a580"
+    },
+    {
+      "kind": 2,
+      "id": 86,
+      "offset": 259807,
+      "raw": "97cd9ba99a81a076"
+    },
+    {
+      "kind": 2,
+      "id": 91,
+      "offset": 260057,
+      "raw": "9542ac46"
+    },
+    {
+      "kind": 2,
+      "id": 94,
+      "offset": 260207,
+      "raw": "94caae31a076"
+    },
+    {
+      "kind": 2,
+      "id": 113,
+      "offset": 261157,
+      "raw": "a1b5a6e09ea0"
+    },
+    {
+      "kind": 3,
+      "id": 0,
+      "offset": 251092,
+      "raw": "9b9796ea9cd7"
+    }
+  ]
+}

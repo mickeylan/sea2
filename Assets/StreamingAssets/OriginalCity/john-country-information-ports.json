@@ -1,0 +1,48 @@
+{
+  "sha256": "902bbdc633ba40cdc3c4d9b790c48b414a9d0d96f93534ce53a1cebf4ae05606",
+  "bytes": 776,
+  "glyphs": 23,
+  "helper5C9A": "558bec50b016f666fe05545f8be55dcb",
+  "reportCountry6": {
+    "pointer": 615,
+    "raw": "9bbfa0f8"
+  },
+  "records": [
+    {
+      "country": 0,
+      "port": 17,
+      "address": 24782,
+      "raw": "ac46ace493c6939c"
+    },
+    {
+      "country": 1,
+      "port": 3,
+      "address": 24474,
+      "raw": "9351a26ea1ed9c66"
+    },
+    {
+      "country": 2,
+      "port": 61,
+      "address": 25750,
+      "raw": "ace49499a444"
+    },
+    {
+      "country": 3,
+      "port": 52,
+      "address": 25552,
+      "raw": "953398b193cb9ad6"
+    },
+    {
+      "country": 4,
+      "port": 27,
+      "address": 25002,
+      "raw": "97cba580948a"
+    },
+    {
+      "country": 5,
+      "port": 59,
+      "address": 25706,
+      "raw": "a39c99fba8a6946b"
+    }
+  ]
+}

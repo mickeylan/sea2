@@ -1,0 +1,54 @@
+{
+  "scope": "port0 culture0 title MESSAGE181 and descriptor name+original suffix; not all information",
+  "bankSHA256": "79a0f9b72ee30fa8797040b509110c80302fed5747b6387ae50b196e79408e12",
+  "bytes": 218,
+  "PAT1SHA256": "c3c82e8b49a831619f0a27289f19e54b5b3f9fc301ca91b13924777a5fd9f00c",
+  "MESSAGE181": {
+    "offset": 11403,
+    "rawHex": "9444936e954900"
+  },
+  "glyphs": [
+    {
+      "code": "0x9444",
+      "offset": 27844,
+      "length": 28,
+      "sha256": "e0e42a1666743fcbff73828a01804a662081c8d798bd6b3913b37e43c33ff41b"
+    },
+    {
+      "code": "0x936e",
+      "offset": 23516,
+      "length": 28,
+      "sha256": "20fcebee0ddafabc11c4bd54b39136e1ec93a109578cc82778ad739c73f697c4"
+    },
+    {
+      "code": "0x9549",
+      "offset": 33336,
+      "length": 28,
+      "sha256": "fcb604d4f21b892cc676a30be5ae1301ebc524a086ad8ed58dd9d120674c1b19"
+    },
+    {
+      "code": "0x967a",
+      "offset": 39900,
+      "length": 28,
+      "sha256": "da1e84cd3fea28db3898e99cf7c0662086a4d204ef090bbdd1badd3e49be200f"
+    },
+    {
+      "code": "0xa076",
+      "offset": 93268,
+      "length": 28,
+      "sha256": "bb2b3a034a694322fa895338b2787ceefde14fc9ea0a73a5b346560e60b160bc"
+    },
+    {
+      "code": "0x93da",
+      "offset": 26448,
+      "length": 28,
+      "sha256": "13092160b77aea325a3da06f2d6ec86e9598d093a7d0f18a93156389507012ad"
+    },
+    {
+      "code": "0xa0aa",
+      "offset": 94600,
+      "length": 28,
+      "sha256": "eb493446b3b18c96a4b5c3e05e96cb7b31c83fc42ff1b0e1c55352dab9bfd091"
+    }
+  ]
+}

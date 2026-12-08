@@ -1,0 +1,1782 @@
+{
+  "schema": "sea2-facility1-raw-v1",
+  "bank": "facility1-resources.bytes",
+  "bankBytes": 8184,
+  "bankSha256": "40ad60696768b6485ed734391d0aacdb1ad0eda7c2e6f75af975affc41cc5c7e",
+  "sources": [
+    {
+      "name": "MENU.DAT",
+      "sha256": "dcf2391a8724ed8edb237952bf6723b412f48567fd2adca611408c16e4217001",
+      "bytes": 2522
+    },
+    {
+      "name": "MESSAGE.DAT",
+      "sha256": "f232fe2835b0dc216830b3bf92721b34df0932313f1deb8916a689e3089eabd8",
+      "bytes": 29232
+    },
+    {
+      "name": "1.PAT",
+      "sha256": "c3c82e8b49a831619f0a27289f19e54b5b3f9fc301ca91b13924777a5fd9f00c",
+      "bytes": 173112
+    }
+  ],
+  "records": [
+    {
+      "source": "MENU.DAT",
+      "id": "000f",
+      "sourceOffset": 514,
+      "pointerHex": "0202023a",
+      "bytes": 56,
+      "sha256": "00607a7d88444d87583a43d30ffb04ddb8405d53c879a65a34c5c94280a66b8a",
+      "rawHex": "0c0693719359a49c93ed0093719359a3d7a49c00a2329cd79df7a3e200a5d79c8d9bbf9845a1e69ee5009cd7955992cb9a8800a8459fba00",
+      "headerHex": "0c06",
+      "asciiSpaceCount": 0,
+      "nulCount": 6
+    },
+    {
+      "source": "MENU.DAT",
+      "id": "000e",
+      "sourceOffset": 476,
+      "pointerHex": "01dc0202",
+      "bytes": 38,
+      "sha256": "6802debbac6a1b034e3f119f6399ee114b7fcfa89833c8e37326c11df227d359",
+      "rawHex": "08049c8d9bbf965aa5cb009cc99491abf097eb00a7fd9988a14e97a9009dd7ae909dc49fdd00",
+      "headerHex": "0804",
+      "asciiSpaceCount": 0,
+      "nulCount": 4
+    },
+    {
+      "source": "MENU.DAT",
+      "id": "000d",
+      "sourceOffset": 445,
+      "pointerHex": "01bd01dc",
+      "bytes": 31,
+      "sha256": "3028738f4b7473a178d84011e875d015d9f57aeb29b1657b8fb54fea0ad8d604",
+      "rawHex": "0a0392d5953197fa9dc49fdd00949197fa9fc4949000949197fa9853ade000",
+      "headerHex": "0a03",
+      "asciiSpaceCount": 0,
+      "nulCount": 3
+    },
+    {
+      "source": "MENU.DAT",
+      "id": "000c",
+      "sourceOffset": 409,
+      "pointerHex": "019901bd",
+      "bytes": 36,
+      "sha256": "80f9e283bf1bce7be0962f6b472e484fd24783efe41fc533714ed51acc46a7f9",
+      "rawHex": "0a04a7f898e99fc19cd7009c8d9bbf98459dc49fdd00a49c202093ed0095ed20209ced00",
+      "headerHex": "0a04",
+      "asciiSpaceCount": 4,
+      "nulCount": 4
+    },
+    {
+      "source": "MENU.DAT",
+      "id": "000b",
+      "sourceOffset": 388,
+      "pointerHex": "01840199",
+      "bytes": 21,
+      "sha256": "f8c418f5dd75711710d54ecb71bf02d43c6f331c14e41a217a37dc55f53c3f3a",
+      "rawHex": "0603adafa1e8009d4e9ef2a1e800a8dcadafa1e800",
+      "headerHex": "0603",
+      "asciiSpaceCount": 0,
+      "nulCount": 3
+    },
+    {
+      "source": "MENU.DAT",
+      "id": "000a",
+      "sourceOffset": 369,
+      "pointerHex": "01710184",
+      "bytes": 19,
+      "sha256": "4783a6d28907624fd87947a1fbc34dc570fa5f7b6ed5506b8d87c94ff818f0cb",
+      "rawHex": "06039d4e92a8009bbfa0f80098a2a9f19b3400",
+      "headerHex": "0603",
+      "asciiSpaceCount": 0,
+      "nulCount": 3
+    },
+    {
+      "source": "MENU.DAT",
+      "id": "002c",
+      "sourceOffset": 1592,
+      "pointerHex": "06380651",
+      "bytes": 25,
+      "sha256": "8c33d19d5cb7634279fad12ddf265eb16dbb5570a9c5eb9cb445f9101809f436",
+      "rawHex": "08039d4e9ef200adbf9fabadafa1e80093bf999aadafa1e800",
+      "headerHex": "0803",
+      "asciiSpaceCount": 0,
+      "nulCount": 3
+    },
+    {
+      "source": "MENU.DAT",
+      "id": "002d",
+      "sourceOffset": 1617,
+      "pointerHex": "06510670",
+      "bytes": 31,
+      "sha256": "7c8565bcf88a5a840ecd17243e91db7b086493afaeff8b3b9c67048827434982",
+      "rawHex": "0a03939c9d42936e9bbfa0f80093a098879bbfa0f80096499dd39ef2a1e800",
+      "headerHex": "0a03",
+      "asciiSpaceCount": 0,
+      "nulCount": 3
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0092",
+      "sourceOffset": 5572,
+      "pointerHex": "15c4",
+      "bytes": 48,
+      "sha256": "7ae1b7c914c1d9b498f66768b87528ce8efc47ac81f0c8a49a29aba2c97724d8",
+      "rawHex": "2573996e95bb9aae9f71a3d29fb19399947497fa9cd7955992cb9a8881340aa7f8938a82a182a097b69876a4db813400",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0093",
+      "sourceOffset": 5620,
+      "pointerHex": "15f4",
+      "bytes": 19,
+      "sha256": "7a84d4fe922b6ebaa34df546df7768fcc13930fb6f15dbf27f5344bbad761ff1",
+      "rawHex": "9ef2987781319876a4db92e19d7892a6813400",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0141",
+      "sourceOffset": 9894,
+      "pointerHex": "26a6",
+      "bytes": 14,
+      "sha256": "bc17cb37e02e8cbd2b0843f59f56a4b0d5a4f0ad166253556e22eb43dcbe3ed1",
+      "rawHex": "9d5581399bf79ceca99c81390a00",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0142",
+      "sourceOffset": 9908,
+      "pointerHex": "26b4",
+      "bytes": 17,
+      "sha256": "638a28d73961dee711de44ed2eeee9aea95c02132afb7b3a1bbe72bea9974244",
+      "rawHex": "9fc38139953299df9475966aa259813800",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0143",
+      "sourceOffset": 9925,
+      "pointerHex": "26c5",
+      "bytes": 21,
+      "sha256": "c54c902441b11640f12ef43156d6c32bd702f8346e4c81ba43151d9895d3f276",
+      "rawHex": "9cdf9cdfa0f4945297fa81319bf7a562988a813900",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0144",
+      "sourceOffset": 9946,
+      "pointerHex": "26da",
+      "bytes": 7,
+      "sha256": "9aa9787bd6f0c74e8cde7fa65015018b70f87bf5604027a0971898fa3ea60eff",
+      "rawHex": "ab69ab69813900",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0145",
+      "sourceOffset": 9953,
+      "pointerHex": "26e1",
+      "bytes": 34,
+      "sha256": "7a20404a27a6770c04933d23c825e2668cc047800310f37a33197073951e5efb",
+      "rawHex": "9f71996e95bb97fa9480ad3481340a9569953292a092b58139a9b4a29997fa813900",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "014a",
+      "sourceOffset": 10125,
+      "pointerHex": "278d",
+      "bytes": 41,
+      "sha256": "7e229fe1755da65ba8b15bcbdf3753af1a80dbfafb56b39d4989e770370e5e07",
+      "rawHex": "ab69ab699dbf97fa9490a295813194fd9dbf9490a49a95f394b395bba2989a6d97fa97a894e8813400",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "014b",
+      "sourceOffset": 10166,
+      "pointerHex": "27b6",
+      "bytes": 31,
+      "sha256": "a481def2d5d4b9ab53b368a8d4a574c903c5474fac156278f97c57b91fde7651",
+      "rawHex": "98b8957081319490a49a95f394b395bba2989a6d97fa97a894e89570813400",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "018e",
+      "sourceOffset": 11484,
+      "pointerHex": "2cdc",
+      "bytes": 15,
+      "sha256": "f8db6a345b4a0d4b0514e6a6bffc0f78766510f7a48175e840234388dc8a8c73",
+      "rawHex": "9dbfa2989a6d9d5892eea69c813800",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "018f",
+      "sourceOffset": 11499,
+      "pointerHex": "2ceb",
+      "bytes": 17,
+      "sha256": "76ef1d68f126682b13e8712375428ce0dec0de35ff6ce198c613ef31f470dba0",
+      "rawHex": "a4d692e19cc3813192e19830a442813400",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0190",
+      "sourceOffset": 11516,
+      "pointerHex": "2cfc",
+      "bytes": 45,
+      "sha256": "36dc06cc01962cb16a78d84f8fbc84814f3576dfe47db23657ae4e1e42f25a52",
+      "rawHex": "a6389cc32573813125739490a49a94b3a84797fa813195bbab85996eae909d4e92a89aaea63897fa96d0813400",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0191",
+      "sourceOffset": 11561,
+      "pointerHex": "2d29",
+      "bytes": 26,
+      "sha256": "5aa29df819395cd1008e6efcfb5566c2ba26eaa4c9bb982eb62f1b66f68c1035",
+      "rawHex": "95bb95f393a9a44a81340a94fdae909c8d9bbf92a8a638257300",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0192",
+      "sourceOffset": 11587,
+      "pointerHex": "2d43",
+      "bytes": 13,
+      "sha256": "346191ef09c8d3f319a35b8616c2665fb01b0517d4828abe70e17ca5f1dd496e",
+      "rawHex": "996e9ab592d094839365813400",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0193",
+      "sourceOffset": 11600,
+      "pointerHex": "2d50",
+      "bytes": 15,
+      "sha256": "235661a63682b0ae5392b397a054d0d9735a75a49bb56255a692020ccac713d3",
+      "rawHex": "a6b1a6b18131989281429d90814200",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0194",
+      "sourceOffset": 11615,
+      "pointerHex": "2d5f",
+      "bytes": 29,
+      "sha256": "c7acab7ac3572acb6ffd651642cda4de9f78032c434c42fb449fcd27fdd2279f",
+      "rawHex": "93b69567a1aa953292a09ab592a8813195bb92f394a02564a2d8813400",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0195",
+      "sourceOffset": 11644,
+      "pointerHex": "2d7c",
+      "bytes": 21,
+      "sha256": "25e397a83a9d4c701eb99f3f8513167d6fe1911097d45b8ecbc9d90273e05cff",
+      "rawHex": "a2658142a562988a94e7a5f596ce9a9ca489813400",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0196",
+      "sourceOffset": 11665,
+      "pointerHex": "2d91",
+      "bytes": 23,
+      "sha256": "44dc61dbbba8c7b986954f0f3812e7d34e8ab0a22c2b75126a681015c46f00dd",
+      "rawHex": "92cb92a895f394b392e19fc4ae84ad8b93fa97fa813400",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0197",
+      "sourceOffset": 11688,
+      "pointerHex": "2da8",
+      "bytes": 21,
+      "sha256": "7af14d330bcfbb70e81955d960bc07bb8405612cb6fc9e2cbe420af20ad789fc",
+      "rawHex": "953297faa3e1a2959fb1aee895bbae849fc4813400",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0198",
+      "sourceOffset": 11709,
+      "pointerHex": "2dbd",
+      "bytes": 49,
+      "sha256": "2a07188a0bb2b395d566ac102cbb350c2a0f82276389179300874c4065e66945",
+      "rawHex": "9aad996e95f394b392eea69c9bd5954797fa9fc49490813192e1a44a813195bb98fd9fc4ae84a5d79532a7f59348813400",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0215",
+      "sourceOffset": 15443,
+      "pointerHex": "3c53",
+      "bytes": 21,
+      "sha256": "07b7b6b973107fdeb511692449a0eaf6953ef993864962ea210fcd87aa8a730a",
+      "rawHex": "92e194e69570813995bb93de94a3a18296d0813900",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0216",
+      "sourceOffset": 15464,
+      "pointerHex": "3c68",
+      "bytes": 21,
+      "sha256": "b0105a2620003bb1d772002f956134acc03c99722636a741d685e9fdbbd49f8d",
+      "rawHex": "a7fd99889ae09d6badafa1e897fa9dc49fdd813800",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0217",
+      "sourceOffset": 15485,
+      "pointerHex": "3c7d",
+      "bytes": 15,
+      "sha256": "57a88e794a93281dd3f978bff871ab094b86df2a78676a62ac68e9538e1709d8",
+      "rawHex": "92eea69ca74b97faadafa1e8813800",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0218",
+      "sourceOffset": 15500,
+      "pointerHex": "3c8c",
+      "bytes": 36,
+      "sha256": "75f37628a6387a0ff66ed64bb57db54d3c32a113ac7a54e64634f63383f4bde6",
+      "rawHex": "9830a44292a68131939e948495bb966a92b781310a92caa2cca6879a6d25649348813400",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "0219",
+      "sourceOffset": 15536,
+      "pointerHex": "3cb0",
+      "bytes": 21,
+      "sha256": "aba3dad08ac17e2778e751211697ae4c89267b27421258cb27f2c307c6f86ca9",
+      "rawHex": "a4d692e19cc38131ab8595f3a7fd9988959a813400",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    },
+    {
+      "source": "MESSAGE.DAT",
+      "id": "021a",
+      "sourceOffset": 15557,
+      "pointerHex": "3cc5",
+      "bytes": 31,
+      "sha256": "01104a5861069afdf2586769898315a9253184259e259c2c20b1f9cf17316f2f",
+      "rawHex": "92b794b89532a63897fa9688813195bb92d7a38fa7fd9988959a92a6813400",
+      "headerHex": "",
+      "asciiSpaceCount": 0,
+      "nulCount": 1
+    }
+  ],
+  "glyphs": [
+    {
+      "code": "8131",
+      "slot": 2,
+      "sourceOffset": 28,
+      "rawHex": "00000000000000000000000000000180018000800080010000000000",
+      "sha256": "d4a9ec44544e9d693cda174a603fb13594ba1e40657b47b3cbcbb11bca0bd231"
+    },
+    {
+      "code": "8134",
+      "slot": 5,
+      "sourceOffset": 112,
+      "rawHex": "00000000000000000000000000000000000001800180000000000000",
+      "sha256": "eb6e19663ce589123215f9c239d0527dad2b8c91e8c9c2c378b38f59b03e5a8a"
+    },
+    {
+      "code": "8138",
+      "slot": 9,
+      "sourceOffset": 224,
+      "rawHex": "000003e00410041000100020004000400040000000c000c000000000",
+      "sha256": "7b22b2f48ef7655cb5a2e6ce36bcb649874feb6c7a6e8ac31c0b5f88e6ab3264"
+    },
+    {
+      "code": "8139",
+      "slot": 10,
+      "sourceOffset": 252,
+      "rawHex": "00000180018001800180018001800180000000000180018000000000",
+      "sha256": "5e5ed9b38df8c9458bec2bda1723a96946b4d021c80608cb95a4caff3dc8336e"
+    },
+    {
+      "code": "8142",
+      "slot": 12,
+      "sourceOffset": 308,
+      "rawHex": "0000000000000000000018c618c60000000000000000000000000000",
+      "sha256": "71b3e1f8f2ecf62b203a0b983a4137c90176ac3dac91853cce8a7bf021a79cec"
+    },
+    {
+      "code": "82a0",
+      "slot": 235,
+      "sourceOffset": 6656,
+      "rawHex": "000003c0042008300850089009100a100c100810042003c000000000",
+      "sha256": "b54f1d4fe06278b62e75253cc9824b990b0f773e8424ae71ee0ae1a5a4e95893"
+    },
+    {
+      "code": "82a1",
+      "slot": 236,
+      "sourceOffset": 6684,
+      "rawHex": "0000008001800280008000800080008000800080008003e000000000",
+      "sha256": "aedfed4ca6fb623bed3ed6861bfa2bcfc2ea605bc324158e014470d6c07382c7"
+    },
+    {
+      "code": "92a0",
+      "slot": 685,
+      "sourceOffset": 19456,
+      "rawHex": "0000000000000000000000007fff0000000000000000000000000000",
+      "sha256": "d389c330092d037462f52b5636dc54b1d2fd0bc8801bddc8a893ddb581123b36"
+    },
+    {
+      "code": "92a6",
+      "slot": 691,
+      "sourceOffset": 19624,
+      "rawHex": "00003ffe00040008003000c000400040004000400040004000400380",
+      "sha256": "ec92f2a1ebcafcb934fe69dea5fcd2cdfa26b511e180fdace4cab2b3c6a018df"
+    },
+    {
+      "code": "92a8",
+      "slot": 693,
+      "sourceOffset": 19680,
+      "rawHex": "00400040004000400080008001400140022004100808100420024001",
+      "sha256": "5b5a3e9dbb3e64db17e6beeee6d608552c851279e27f099ee39581e6d467acdb"
+    },
+    {
+      "code": "92b5",
+      "slot": 706,
+      "sourceOffset": 20052,
+      "rawHex": "00007fff00800080008000e000900088008400800080008000800080",
+      "sha256": "99eb3c8d5e291fadde7cb6349c105c003112013ac6a36cfd7fa0efc743ccdfaa"
+    },
+    {
+      "code": "92b7",
+      "slot": 708,
+      "sourceOffset": 20108,
+      "rawHex": "0100010001000100010001fc0100010001000100010001007fff0000",
+      "sha256": "a43fe7ab0b1c741297b177705d3c43b7025858fa490d507371ad452adabec981"
+    },
+    {
+      "code": "92ca",
+      "slot": 727,
+      "sourceOffset": 20648,
+      "rawHex": "0080008000807fff0080008001400120022002100410080810046003",
+      "sha256": "502a066c0e3cf74fbcf5551163d5372257d958e0c1c6f1b1bbed3f1b687258cb"
+    },
+    {
+      "code": "92cb",
+      "slot": 728,
+      "sourceOffset": 20676,
+      "rawHex": "01000100010002087fff020804080810161001a000e0011006083804",
+      "sha256": "cc2c3b39b5d38601ef4dfa3a65bc3f713403bc380a57d902525054baef746ce1"
+    },
+    {
+      "code": "92d0",
+      "slot": 733,
+      "sourceOffset": 20816,
+      "rawHex": "00800080008008900888088410841082208240820080008000800300",
+      "sha256": "0241e2d4d0c1424db45febfa5f0e9e6b0b46a4d62fe671274e0b2e802d58057e"
+    },
+    {
+      "code": "92d5",
+      "slot": 738,
+      "sourceOffset": 20956,
+      "rawHex": "000000003ffe0080008000800080008000800080008000807fff0000",
+      "sha256": "bc16dfd8df456e049925a5cb478c1a43293b327746190a78173f8f282929985a"
+    },
+    {
+      "code": "92d7",
+      "slot": 740,
+      "sourceOffset": 21020,
+      "rawHex": "00003ffc00042004200420043ffc2004200020002001200120011fff",
+      "sha256": "ffb30ce1cbb19149a2a9afd00a2a7d691f5b9b5d31e52198b131f7bb0ef02345"
+    },
+    {
+      "code": "92e1",
+      "slot": 750,
+      "sourceOffset": 21300,
+      "rawHex": "00007fff004000800180029004880884108220814081008000800080",
+      "sha256": "e8f1a8e840d9908ffeac100a143b545ed35a7f9ea6bda6bc1fb1ff61f989389d"
+    },
+    {
+      "code": "92ee",
+      "slot": 763,
+      "sourceOffset": 21672,
+      "rawHex": "081008101010101028102bff48104810081008100810081008100810",
+      "sha256": "51a72bea2651e2ac02b326e62ea2ef044f7ad5fbb12847279618a4d80ad1df28"
+    },
+    {
+      "code": "92f3",
+      "slot": 768,
+      "sourceOffset": 21812,
+      "rawHex": "0080014002200410080817f4200240011ff8000800080010002000c0",
+      "sha256": "afdf99a73a539486afc16b7b29ad0f5877f8a92e4e214904980df5d85f3b9787"
+    },
+    {
+      "code": "9348",
+      "slot": 796,
+      "sourceOffset": 22612,
+      "rawHex": "00001ffc00800080008000807fff0140022002200410080810046003",
+      "sha256": "592f4de3a086fbeab7a7a1ff2a99a529fb2995793f4178b05345c79aec34a2ad"
+    },
+    {
+      "code": "9359",
+      "slot": 813,
+      "sourceOffset": 23096,
+      "rawHex": "000c1ff0008000801ffc008000807fff008000800080008000800700",
+      "sha256": "36e7092719f3c3a92fcaf9956d1f6996d524926905cf5b5b46a0bb72b60b2cb6"
+    },
+    {
+      "code": "9365",
+      "slot": 819,
+      "sourceOffset": 23264,
+      "rawHex": "0100008000807fff0200020003fc0204020404040404080410082070",
+      "sha256": "a7fadd44af69e86a67b1cd6fbda5be6b1f27486e27a1fb7a8481096ecee1b7b9"
+    },
+    {
+      "code": "936e",
+      "slot": 828,
+      "sourceOffset": 23516,
+      "rawHex": "204020402040204020403f7e2040204020402040204123412c41303f",
+      "sha256": "20fcebee0ddafabc11c4bd54b39136e1ec93a109578cc82778ad739c73f697c4"
+    },
+    {
+      "code": "9371",
+      "slot": 831,
+      "sourceOffset": 23608,
+      "rawHex": "008000800080008c7eb002c002a004a0049008901088208440830380",
+      "sha256": "bba6292df92a2a27b4711d84dfe8d6b0e07f16eea8d95a6b103fce8f44f87c70"
+    },
+    {
+      "code": "938a",
+      "slot": 851,
+      "sourceOffset": 24176,
+      "rawHex": "080408041004100427ff30045104508410441044100410041004101c",
+      "sha256": "22924724fadf3a57c2c2af0ec88275aeba2bb8daf24ce06fa7775c595aaf05ec"
+    },
+    {
+      "code": "9399",
+      "slot": 866,
+      "sourceOffset": 24604,
+      "rawHex": "008010841084108410841ffc0080008020822082208220823ffe2002",
+      "sha256": "2b9a39574462ebc1aa83f1cf6a6dbc14f4a2351ffa7cb6c9efc95b1f2d56d44e"
+    },
+    {
+      "code": "939c",
+      "slot": 869,
+      "sourceOffset": 24688,
+      "rawHex": "0800080008007fbe08a208a208a208a208a208a210a210a2213e4622",
+      "sha256": "bf32390463aeab58bf09a6233fdf46ecadc83017a9947bb0174bec8d2946b8f5"
+    },
+    {
+      "code": "939e",
+      "slot": 871,
+      "sourceOffset": 24744,
+      "rawHex": "080008001ffc100420044fc4084408440fc4080408180801080107ff",
+      "sha256": "e85110e4b6ff1c83e171f9cdf5410cd01b33e16cd524087157e0e61c557c4e16"
+    },
+    {
+      "code": "93a0",
+      "slot": 873,
+      "sourceOffset": 24800,
+      "rawHex": "022002200220022002207e3f0220022002200220022102210e21701f",
+      "sha256": "b04c4e4102044bcd4d42e72afceb528003588ebdc500da60e5fe45a4403fb707"
+    },
+    {
+      "code": "93a9",
+      "slot": 882,
+      "sourceOffset": 25052,
+      "rawHex": "0080008000801ffc0080008000807fff010002100408083c1fc20002",
+      "sha256": "7ac30676f53e8a26a8fce89f146abee699a40ca7ab4de12c24f44dd58128abaf"
+    },
+    {
+      "code": "93b6",
+      "slot": 895,
+      "sourceOffset": 25424,
+      "rawHex": "000000001ffc100410041004100410041ffc00000410080810042002",
+      "sha256": "c6dc13934cbed12e0bd38de8349eaff1d2dc80412e8519aea4a4862c0a43286f"
+    },
+    {
+      "code": "93bf",
+      "slot": 904,
+      "sourceOffset": 25684,
+      "rawHex": "081008100f9010901090289844940312011102100410081010102010",
+      "sha256": "2eb6469c767d009f6f59091076598ac1b532509e1455cd5d83a29f38276adf51"
+    },
+    {
+      "code": "93de",
+      "slot": 935,
+      "sourceOffset": 26560,
+      "rawHex": "00003ffe008000800080088008fc088008800880088008807fff0000",
+      "sha256": "3182771d9e367468e08b0eb2826e40919b1039b36980b5968fee935fecd994b4"
+    },
+    {
+      "code": "93ed",
+      "slot": 950,
+      "sourceOffset": 26988,
+      "rawHex": "00001ffc1084108410841ffc108410841ffc1084108420842084401c",
+      "sha256": "0e13d91d0fe2cb5649c50b1cb5973a048f4938636460a058e5464e460d7c083b"
+    },
+    {
+      "code": "93fa",
+      "slot": 963,
+      "sourceOffset": 27360,
+      "rawHex": "00007fff010001000200020004000ffe140224024402040207fe0402",
+      "sha256": "3d59ceada69c3abdb0c21ae03dc007411b65f46d92d4443b57c159c37231e232"
+    },
+    {
+      "code": "9452",
+      "slot": 994,
+      "sourceOffset": 28244,
+      "rawHex": "0080108408840488049000807fff022002200420042008211021601f",
+      "sha256": "7df3a5d06c13cdfddce41297b177b0b406f441159a6c78fd3a8388a58bcf7755"
+    },
+    {
+      "code": "9474",
+      "slot": 1022,
+      "sourceOffset": 29036,
+      "rawHex": "0100010003f804080a10112000c0008003fe06021a02620203fe0202",
+      "sha256": "5e119d59b1aae56d76ec2909fd679e8a2f06f83bd74e63c8cdbd6c49a1d615f2"
+    },
+    {
+      "code": "9475",
+      "slot": 1023,
+      "sourceOffset": 29064,
+      "rawHex": "0080014002200410080817f4200240010ff80808080808080ff80808",
+      "sha256": "7943e6e8ed97e2110c8aca160e0483a62e1d4a092672dcb419dfa3965a31352d"
+    },
+    {
+      "code": "9480",
+      "slot": 1029,
+      "sourceOffset": 29240,
+      "rawHex": "00003ffe2002200227f224122412241227f2241220023ffe20020000",
+      "sha256": "00557895205d45c8899d8a700902a6073fc3c75990922031bddba45ea5a19f0b"
+    },
+    {
+      "code": "9483",
+      "slot": 1032,
+      "sourceOffset": 29324,
+      "rawHex": "00101010109010937c9d10f1139110921092109010901c816081007f",
+      "sha256": "59c10b231fb5ecde7af4599ff60d71b3cc50176e3c66e5c25f0c3588a0a1996a"
+    },
+    {
+      "code": "9484",
+      "slot": 1033,
+      "sourceOffset": 29352,
+      "rawHex": "0100010002007fff04000820182028204bfe08200820082008200bff",
+      "sha256": "b829d12f7a355c74faf72aac2d53c7284f07e797fb109ccca109d86166838129"
+    },
+    {
+      "code": "9490",
+      "slot": 1045,
+      "sourceOffset": 29696,
+      "rawHex": "100010fe12027f0412081210221023ff641014100810141022104070",
+      "sha256": "ea088d968d7d97613fc335dcce87536d48e2a37e1a7b79639f70d7854f4477db"
+    },
+    {
+      "code": "9491",
+      "slot": 1046,
+      "sourceOffset": 29724,
+      "rawHex": "1010109014907e9724f92591249224924490349008911481207f4000",
+      "sha256": "efc34fcf51fddb7c989e951a7c17f9c28270e056c3ad9ae3019c657ad3e4eed5"
+    },
+    {
+      "code": "94a0",
+      "slot": 1061,
+      "sourceOffset": 30144,
+      "rawHex": "040008001ffe204000400ffc0840084008407fff0040004000400040",
+      "sha256": "a5a8f59ff7368f22a99bfc40ffbf2d6a9e0609e1ba0b02bdd0a09857ef8122e9"
+    },
+    {
+      "code": "94a3",
+      "slot": 1064,
+      "sourceOffset": 30236,
+      "rawHex": "10201010101059ff54805480508050805080108010801080107f1000",
+      "sha256": "c070b5fc8f6f4d397faf2d99c9ea2a90b4f501e58d2c5094a182a5d8b3a9e371"
+    },
+    {
+      "code": "94b3",
+      "slot": 1080,
+      "sourceOffset": 30684,
+      "rawHex": "01007fff0200040007fc0c04140427fc4404040407fc04040804101c",
+      "sha256": "b74dbfa66cd7e93b9a021526590785f953b20afa415b6390f88af9421bb5cc84"
+    },
+    {
+      "code": "94b8",
+      "slot": 1085,
+      "sourceOffset": 30832,
+      "rawHex": "008000807cff012201240220002000507c5000480088010406021801",
+      "sha256": "da54e3d71543fb093c087003725fb4f44fae02f5baa5245e5c94639102957525"
+    },
+    {
+      "code": "94e6",
+      "slot": 1131,
+      "sourceOffset": 32136,
+      "rawHex": "0800107e20004400040009ff08081008300850081008100810081038",
+      "sha256": "d78bb4254d490a870ec6ac3999c429ac56d0c0f2c70c310f894bd567b3fd65c6"
+    },
+    {
+      "code": "94e7",
+      "slot": 1132,
+      "sourceOffset": 32164,
+      "rawHex": "010000807fff0100020004840888185028204820081008c80b040c03",
+      "sha256": "fb6037dd893e3c9a3158d544a3ef94f5c750f9ed0866c65880651e4db3091a58"
+    },
+    {
+      "code": "94e8",
+      "slot": 1133,
+      "sourceOffset": 32192,
+      "rawHex": "00007fff022002203ffe222222222222241e2802200220023ffe2002",
+      "sha256": "057bf405981b568507edfcc5315479c56b2a3d189bf2b842baf7e3c4831c83fa"
+    },
+    {
+      "code": "94fd",
+      "slot": 1154,
+      "sourceOffset": 32796,
+      "rawHex": "080009fc11041104310431fc51045104110411fc1000100017ff1000",
+      "sha256": "b001612330a184d69ac82957b2874a7d40307d950f087f46b492cab19ce05c82"
+    },
+    {
+      "code": "9531",
+      "slot": 1156,
+      "sourceOffset": 32852,
+      "rawHex": "08800880110011ff222032205420143e10201020103e102010201020",
+      "sha256": "8ae86a9c2366651015ba17ec7e34c56e8b9a3942c0b7a1fff08288c1cbdb58ac"
+    },
+    {
+      "code": "9532",
+      "slot": 1157,
+      "sourceOffset": 32880,
+      "rawHex": "08400840108010ff2111321154121010109410921112111112111070",
+      "sha256": "54f82ffaf2e6182d3e291622ac3ce0b4905e625e0985765ab995af154f97cdc2"
+    },
+    {
+      "code": "9547",
+      "slot": 1171,
+      "sourceOffset": 33280,
+      "rawHex": "00013f81209120913f91081108110f91089110911091208120814306",
+      "sha256": "28542f203621e284d469c6dca033a86a43eede9fd42ff760234f0e313230756f"
+    },
+    {
+      "code": "9559",
+      "slot": 1189,
+      "sourceOffset": 33792,
+      "rawHex": "000003fe7a224a224a224a224bfe4a007a004a0002010201020101ff",
+      "sha256": "0a4f646d72a5c0a2636530266e3a1b17f9bae57888dd2a6b7e68b517c39613ab"
+    },
+    {
+      "code": "9567",
+      "slot": 1197,
+      "sourceOffset": 34016,
+      "rawHex": "088008800ffc1080208000807fff00001ffc1004100410041ffc1004",
+      "sha256": "f5d39d14f74aa5090ed779d8e29ca04d6aac661e965f5c3c40ca397268e4c6a9"
+    },
+    {
+      "code": "9569",
+      "slot": 1199,
+      "sourceOffset": 34072,
+      "rawHex": "0040008000ff79294a2948494849489149117a21484100810302001c",
+      "sha256": "baa02ec5eecd6163a15574ed5849fc55b6e8c533cfe7760eaaacdf26bdca1515"
+    },
+    {
+      "code": "9570",
+      "slot": 1206,
+      "sourceOffset": 34268,
+      "rawHex": "000000fe788848884908490849ff482878484888410802080c080038",
+      "sha256": "2ea5d89b9f6486e0c0bb8e9bb439b335b9cf68a14723589563edf4c5e5614586"
+    },
+    {
+      "code": "959a",
+      "slot": 1243,
+      "sourceOffset": 35328,
+      "rawHex": "010000807fff400140020ff8000000007fff0220022004210821301f",
+      "sha256": "589449b7ffa05657f9a86a464eb2a5c62880e1cea95903f99e1dff62e5ba5a63"
+    },
+    {
+      "code": "95bb",
+      "slot": 1276,
+      "sourceOffset": 36260,
+      "rawHex": "03207c26082108207fff082008220b121c1468180810082908453983",
+      "sha256": "aa1b14133c17ace525da00d60d6576da6087b155e522494beea3677b41bd37c9"
+    },
+    {
+      "code": "95ed",
+      "slot": 1326,
+      "sourceOffset": 37684,
+      "rawHex": "2040104003fc404420440044004417ff104020902088210442024c02",
+      "sha256": "60e773be5ceb692c751244410589cd9ba8361f7906b8112bbefccd0313b9ebf5"
+    },
+    {
+      "code": "95f3",
+      "slot": 1332,
+      "sourceOffset": 37852,
+      "rawHex": "2080108000fc410421040228141013fe1104208820502070418c4e03",
+      "sha256": "16658f0fe65f5f880784b875d4fac2a281e2bb48b4b92f72dacf780a7b62f4b7"
+    },
+    {
+      "code": "9649",
+      "slot": 1361,
+      "sourceOffset": 38680,
+      "rawHex": "06007810081008107f10082018201c202a4428424882090f09f10801",
+      "sha256": "8df8f24899f1f409bbb4b2f8f8eebb305dc92ba1bd9f58fde5185faf18250aea"
+    },
+    {
+      "code": "965a",
+      "slot": 1378,
+      "sourceOffset": 39164,
+      "rawHex": "0ff8080808080ff8080808080ff8080808080ff8022104211821601f",
+      "sha256": "16e87375b7b761fe674616853bdc85e7dcdfdc444dbffec620e5f5416b9c3741"
+    },
+    {
+      "code": "966a",
+      "slot": 1388,
+      "sourceOffset": 39452,
+      "rawHex": "010002000ff808080ff808090ffa080c09f83e280048018806081838",
+      "sha256": "5998e9f03d276f2ed9a833ebe4624fa17131ae937c57c2d0676c6bc361ee8df9"
+    },
+    {
+      "code": "9688",
+      "slot": 1413,
+      "sourceOffset": 40160,
+      "rawHex": "00807fff00801ffc10841ffc00803ffe00827fff00823ffe00800380",
+      "sha256": "b8e7e9cdb02da6a298702f183f33d7c1829087459b82e5ff2607163ff6a3cee0"
+    },
+    {
+      "code": "96ce",
+      "slot": 1483,
+      "sourceOffset": 42152,
+      "rawHex": "01803e000400043f7fa104210c210e21152125214421043f04210400",
+      "sha256": "4e4d8441ec025fad04e5d5ad75d152bbe88646a8eb07990b30296fe93366c469"
+    },
+    {
+      "code": "96d0",
+      "slot": 1485,
+      "sourceOffset": 42208,
+      "rawHex": "000003fe7a024a024bfe4a004a804a807afe4a80048004810881007f",
+      "sha256": "5868097b97cd440355139e327fe9691834e6e78d580ffe0ec8e1d627f83accc2"
+    },
+    {
+      "code": "97a8",
+      "slot": 1633,
+      "sourceOffset": 46416,
+      "rawHex": "008000807fff00801ffc10841ffc10841ffc02a00490088810846083",
+      "sha256": "355894c20b9c772d7b8264451f45ae831c0c925068886074c33f97268a106cb8"
+    },
+    {
+      "code": "97a9",
+      "slot": 1634,
+      "sourceOffset": 46444,
+      "rawHex": "00001ffc10841ffc10841ffc108400807fff02a00490088810846083",
+      "sha256": "22d3b3b6668cc211d9f62dc168258195e3435a309295d2789c1624dade32830b"
+    },
+    {
+      "code": "97b6",
+      "slot": 1647,
+      "sourceOffset": 46816,
+      "rawHex": "0840084008407eff088419042c442a44482848280810082808440983",
+      "sha256": "50fe12723508baa645315b79873ca617ee02807eb2cbe45d1e09bcab0b7d3e4f"
+    },
+    {
+      "code": "97eb",
+      "slot": 1700,
+      "sourceOffset": 48324,
+      "rawHex": "0840284028803eff49494a4908490e49789109110a2108410982080c",
+      "sha256": "3ed4d3c6afda856429433b7bcbeaca1aaa66991d2a18b1bf041003f9ec0c1103"
+    },
+    {
+      "code": "97fa",
+      "slot": 1715,
+      "sourceOffset": 48752,
+      "rawHex": "0820082010203e7f2241228122213e112209220922013e012202000c",
+      "sha256": "7e2452753197f2a0fa039bad536ee4054e9820b9378991e8c4ffc2797bca2d09"
+    },
+    {
+      "code": "9830",
+      "slot": 1719,
+      "sourceOffset": 48864,
+      "rawHex": "100010001fbf2421442104217fa104210a21092110bf10a120004000",
+      "sha256": "47ac9440cbd048196d7b6cd9b04e2c95e08f1cdeb46950e7c69f91b50d45580b"
+    },
+    {
+      "code": "9845",
+      "slot": 1733,
+      "sourceOffset": 49264,
+      "rawHex": "00821ff4008800907fff0080010007fc0c04140467fc0404040407fc",
+      "sha256": "96e0fa49f002b7b40de7dceabd75942ddde7ff08761fd3cee645c6786fa3ed62"
+    },
+    {
+      "code": "9853",
+      "slot": 1747,
+      "sourceOffset": 49664,
+      "rawHex": "08087f7f0808090800807fff0200020003fc02040404080410086030",
+      "sha256": "385d59191461bfad5064a508270fe091b3e755bb6e8d990eab217b14bf9ff28a"
+    },
+    {
+      "code": "9876",
+      "slot": 1776,
+      "sourceOffset": 50484,
+      "rawHex": "00c0012002100408180467fb008000801ffc00800884048804907fff",
+      "sha256": "6a3fe716871900e7d94557620f8f6df08553be9eac01183fde539bfa2b2e4a6f"
+    },
+    {
+      "code": "9877",
+      "slot": 1777,
+      "sourceOffset": 50512,
+      "rawHex": "000007fc040007f8040007f804007fff09040888085009200a180c07",
+      "sha256": "ab71ed2c0a197a1ef250ff346afd24a35b4a917c5b87c7594f42274c6b35b83a"
+    },
+    {
+      "code": "9887",
+      "slot": 1788,
+      "sourceOffset": 50828,
+      "rawHex": "022002207e3f022002203e3e022002200e3f72200420042008203020",
+      "sha256": "b01870aaa3912aedd5a3a5c19230b78887cecc1fc10f59cc15f16ea8b7c4b410"
+    },
+    {
+      "code": "988a",
+      "slot": 1791,
+      "sourceOffset": 50912,
+      "rawHex": "010000807fff00000ff808080ff800003fff2001422202200421381f",
+      "sha256": "d5760873f0090d43c700d78717ebf029627e0779c97afab83d0c6a823ed87498"
+    },
+    {
+      "code": "9892",
+      "slot": 1799,
+      "sourceOffset": 51136,
+      "rawHex": "080009fc11041104210431fc5124502017ff10201124122214211020",
+      "sha256": "9af5c479257010e5333642118071e6869e67d5108d8725783f8e180a1de1ea08"
+    },
+    {
+      "code": "98a2",
+      "slot": 1815,
+      "sourceOffset": 51592,
+      "rawHex": "00003ffe20022ffa20022ffa00000ff808080ff808080ff808080ff8",
+      "sha256": "ec5850aeb7d9fe8a02d0fda93f109dc3b29a3086d471e80af4387fa9d5e9e3f1"
+    },
+    {
+      "code": "98b8",
+      "slot": 1837,
+      "sourceOffset": 52224,
+      "rawHex": "0104010407df790449044800490848884890785048200050018c0603",
+      "sha256": "5acb1b206ee9c5ec9d4fbad1a995bae606ac5abbf3cfd68e33d31de68658898e"
+    },
+    {
+      "code": "98e9",
+      "slot": 1886,
+      "sourceOffset": 53612,
+      "rawHex": "010020803fff440147f20a201140208003600c1877f70410041007f0",
+      "sha256": "ee2b95e8c494c6dc37e19ee1614acbe69b45f5230defea1a6f9e0f0360eaaa1c"
+    },
+    {
+      "code": "98fd",
+      "slot": 1906,
+      "sourceOffset": 54180,
+      "rawHex": "09fc1104210445fc0904110431fc5121111211141108112411421181",
+      "sha256": "8bd2978ad6e7a0e27cfd3a7269f414ae212fa35a267810979473ea9f6a2fdceb"
+    },
+    {
+      "code": "996e",
+      "slot": 1956,
+      "sourceOffset": 55604,
+      "rawHex": "00000ff808080ff808080ff800007fff0080088008fc0c80128061ff",
+      "sha256": "6db39d736c16b33ecd8c2941f6971b6048df65a74372e2f3c0a440ccc41384cd"
+    },
+    {
+      "code": "9988",
+      "slot": 1977,
+      "sourceOffset": 56200,
+      "rawHex": "008000807fff0490088810842ffb48080ff808080ff800007fff0000",
+      "sha256": "6ccad215b2945d36086b4302b322bf31322793f35792b87a8f236c6196ddf874"
+    },
+    {
+      "code": "999a",
+      "slot": 1995,
+      "sourceOffset": 56712,
+      "rawHex": "21041088005047ff2020002013fe1020202027ff2020402040200020",
+      "sha256": "566a537a889a5ccb62c4f45e519af1e65127f9bfdff85dd7facddc7fe6cca4c2"
+    },
+    {
+      "code": "99df",
+      "slot": 2064,
+      "sourceOffset": 58676,
+      "rawHex": "00380fc000801ffc01007fff04000ff8140827f8440807f8040807f8",
+      "sha256": "739968a8cb4fa55efd7a59686ed7421ad503b891d682633d596f4816cec4a700"
+    },
+    {
+      "code": "9a6d",
+      "slot": 2143,
+      "sourceOffset": 60928,
+      "rawHex": "00007fff02203ffe222222223ffe020002107fff04100e2001e03e1e",
+      "sha256": "738ee54ef66320ebe5b954e4eedb12a920f3a1209fd96dff134070ff0b2a9e5a"
+    },
+    {
+      "code": "9a88",
+      "slot": 2165,
+      "sourceOffset": 61552,
+      "rawHex": "0800043e3f22212221243f28212421223f2222222132272c39200020",
+      "sha256": "2c879c073f80e979d42bdfc80db2fc2c687e8330dfa3536b692966e63702b1d5"
+    },
+    {
+      "code": "9a9c",
+      "slot": 2185,
+      "sourceOffset": 62120,
+      "rawHex": "041002207fff008001000ffc08040ffc080408040ffc080408040ffc",
+      "sha256": "553897fadcbc6d04aa1627e05f47b048df42771ee66befd2f90325b90ef80e42"
+    },
+    {
+      "code": "9aad",
+      "slot": 2202,
+      "sourceOffset": 62604,
+      "rawHex": "080117e111092109324957e91129110917c91109110911e11f011007",
+      "sha256": "b9a3c3da4bd951f469b4ac60c453ded7232d66373825e756dbd0a7585b8cfbf6"
+    },
+    {
+      "code": "9aae",
+      "slot": 2203,
+      "sourceOffset": 62632,
+      "rawHex": "08000bcf0a49124913cf2249324953cf120112011201120112011207",
+      "sha256": "307aeb88a3f1feaa98f2f896e8a2655ce6c33d47d68bd1ee88ed568d69813146"
+    },
+    {
+      "code": "9ab5",
+      "slot": 2210,
+      "sourceOffset": 62828,
+      "rawHex": "08000bfe1222122233fe3222522212fa128a128a12fa120213fe1202",
+      "sha256": "1581a76fbde62099fdede872cf8b4b6736a0d40ea760345dc59bb9428a7a6403"
+    },
+    {
+      "code": "9ae0",
+      "slot": 2253,
+      "sourceOffset": 64056,
+      "rawHex": "000007ef0129792a492a4bec492a492a4be979294929022e02280448",
+      "sha256": "3763509f262f373fa6f6a8426d4b8e3468e0ebb32e7727fb8ef39875b9339528"
+    },
+    {
+      "code": "9b34",
+      "slot": 2287,
+      "sourceOffset": 65024,
+      "rawHex": "00807fff40015ffa0100068418c80150066018d00148064438830300",
+      "sha256": "a83d3ce5a77a5697e51489053a7fa40aedcb404187bc19dbabc1a47847ee064d"
+    },
+    {
+      "code": "9bbf",
+      "slot": 2408,
+      "sourceOffset": 68460,
+      "rawHex": "0200220017ff040049fe2142012217ff12422222222223ff40044038",
+      "sha256": "996269bad19339b9e7f0a33db29ddcc0dff32a1ceb9a51d7e5c6497fdb7d22e4"
+    },
+    {
+      "code": "9bd5",
+      "slot": 2430,
+      "sourceOffset": 69084,
+      "rawHex": "0810281029ff3e10481048fe08040e0479ff0884084408440804081c",
+      "sha256": "358683cbb44759e8fc171f1e6d2324d744441e395471568bc1a58fadf48218f8"
+    },
+    {
+      "code": "9bf7",
+      "slot": 2464,
+      "sourceOffset": 70052,
+      "rawHex": "00803ffe01000ff808080ff808080ff808080ff808087fff08083006",
+      "sha256": "95138f525ee5cf65161e7dcb25d87869dd0997e3af5744aaf7d48cc20a8d1e7f"
+    },
+    {
+      "code": "9c8d",
+      "slot": 2546,
+      "sourceOffset": 72388,
+      "rawHex": "081010083e0822ff32002a00223c7f24222432242a24224522454687",
+      "sha256": "186c8e6864168a7dcd3f1785f2944679fe4aea4d57825c0cade8eb9ea1d6c1c8"
+    },
+    {
+      "code": "9cc3",
+      "slot": 2600,
+      "sourceOffset": 73924,
+      "rawHex": "0800087e3e42084208427f7e084028402f412841383f2800260041ff",
+      "sha256": "c7f3c59e0f7778643503da7f87b8bc0f90bb59aa2c52a55a4fee2746a98df5e2"
+    },
+    {
+      "code": "9cc9",
+      "slot": 2606,
+      "sourceOffset": 74092,
+      "rawHex": "01042084104803fe7020102017ff204070881104120220005c0003ff",
+      "sha256": "048b4edeb56e8ce1e877ec6edbf96c6adc383e9e710dd1ab27973ef2dc7f7bda"
+    },
+    {
+      "code": "9cd7",
+      "slot": 2620,
+      "sourceOffset": 74492,
+      "rawHex": "000027fe1090009047fe24920492150e160225fa2402240247fe4402",
+      "sha256": "8c80ab4900f8093d412c5a87b3e8a1259b4069b2b4945b360f1bd09347789db9"
+    },
+    {
+      "code": "9cdf",
+      "slot": 2628,
+      "sourceOffset": 74716,
+      "rawHex": "3f3f21213f3f21213f3f2001208120812141212122112c0d20012007",
+      "sha256": "7f6404e7f3911b5ea1e81f43a5089f455fc2c68e6edfddeeb98a009a8a77faba"
+    },
+    {
+      "code": "9cec",
+      "slot": 2641,
+      "sourceOffset": 75088,
+      "rawHex": "00807fff00000ff808080ff800003ffe200227f2241227f22002200e",
+      "sha256": "6072a7b1e7a018e394d8221e57c52d403aa52c7b94ef196ed79d6a31a18ce667"
+    },
+    {
+      "code": "9ced",
+      "slot": 2642,
+      "sourceOffset": 75116,
+      "rawHex": "20012f7d22112f7d22112f7d20012001200120012001200120012007",
+      "sha256": "b062f0eb13c4184a559d873b3e59bdd4a4b2f0826f30ade6835b69621febf32f"
+    },
+    {
+      "code": "9d42",
+      "slot": 2670,
+      "sourceOffset": 75916,
+      "rawHex": "11107fd011101f7f04113f91249124913f9104117fe1042104410486",
+      "sha256": "c5f597fdfbe8b5539f5e44ef2f3a5c9bb568f6c01d0d413550bbee857b8140c3"
+    },
+    {
+      "code": "9d4e",
+      "slot": 2682,
+      "sourceOffset": 76252,
+      "rawHex": "010000807fff041002203ffe2222243e380227f22412241227f22006",
+      "sha256": "9bb9e3a01500ae47bb40f88e3fe47791445e92bf7eac0fc147d1b5e92f2d8749"
+    },
+    {
+      "code": "9d55",
+      "slot": 2689,
+      "sourceOffset": 76456,
+      "rawHex": "000007bf74825502563a552a54aa54aa54aa76ba552a04020402040e",
+      "sha256": "c6e6158b9b8b6fa2bd2bb35d5a1e361d3107ec7b2c9fd9a821920cb88009e145"
+    },
+    {
+      "code": "9d58",
+      "slot": 2692,
+      "sourceOffset": 76540,
+      "rawHex": "00003f7e21423f7e21423f7e2002200223e22222222223e22002200e",
+      "sha256": "28326f6332487272cab8f945f994bb3461556cdf3da9e474d03b701711a6eff6"
+    },
+    {
+      "code": "9d6b",
+      "slot": 2705,
+      "sourceOffset": 76912,
+      "rawHex": "3ffe2052204a3ffe20422f42294a294a2f52202227623896230a3ffe",
+      "sha256": "b2c408f5dcc8b18c6414748105a100874435ff1dc1825f3431dbda93256d7f81"
+    },
+    {
+      "code": "9d78",
+      "slot": 2718,
+      "sourceOffset": 77276,
+      "rawHex": "10203e20427fa4411881127924494f49114931794a4904011801600e",
+      "sha256": "b510639a123bf6832678ddee779014de84e5d0982295abe0966f4c784d7727b7"
+    },
+    {
+      "code": "9d90",
+      "slot": 2737,
+      "sourceOffset": 77824,
+      "rawHex": "00807fff4101409212241242228907f978000080108410841ffc1004",
+      "sha256": "0132139e3369807c4de8bfdc431c53ac76a77276a8f5f31510153296994790d9"
+    },
+    {
+      "code": "9dbf",
+      "slot": 2784,
+      "sourceOffset": 79156,
+      "rawHex": "0840088010ff111132125054109211111070010014841402240943f9",
+      "sha256": "c7327d50e58f52dacc6c320a885ab8d12a5ea4789736b16aeee392e82f669fc2"
+    },
+    {
+      "code": "9dc4",
+      "slot": 2789,
+      "sourceOffset": 79296,
+      "rawHex": "101011ff101058fe541055ff500050fe508210fe108210fe1102120e",
+      "sha256": "0f99b49adf4a27c536884ded38e5e5b79fd65e1c511a8516d351f036ad876bde"
+    },
+    {
+      "code": "9dd3",
+      "slot": 2804,
+      "sourceOffset": 79724,
+      "rawHex": "0820081009ff7e00080008fe08820e8278fe0810085408920b111830",
+      "sha256": "640b09e27088fce189409b30d15351df423415456c02628eef84c022bb6ad0a2"
+    },
+    {
+      "code": "9dd7",
+      "slot": 2808,
+      "sourceOffset": 79836,
+      "rawHex": "100013fe12527a541090110e1a20702013fe102010a8112412223020",
+      "sha256": "1e79005e05d3cf53ab7f5423433376bfe051a2ff80bd3b412be3813ea3d7919b"
+    },
+    {
+      "code": "9df7",
+      "slot": 2840,
+      "sourceOffset": 80748,
+      "rawHex": "081014101220213f5e6208a208227f1408142a082918492408421981",
+      "sha256": "0e34cc103a3530395d49a9a96b2f1c8a41632811da6675eaeed59fbd1c204651"
+    },
+    {
+      "code": "9ee5",
+      "slot": 3010,
+      "sourceOffset": 85588,
+      "rawHex": "00307fc0250f25293d29252925293d29252925692daf342844480588",
+      "sha256": "7663d2b21c1c8ea373912b9b315f49f3bac3451b7c7e18ee4f5c7313f9e02188"
+    },
+    {
+      "code": "9ef2",
+      "slot": 3023,
+      "sourceOffset": 85952,
+      "rawHex": "040008243e24222432242a4322807f00227e32422a422242427e4642",
+      "sha256": "c8640642ef0141d877326d755551a33262c652b4c103d92d798ba1fc3607e372"
+    },
+    {
+      "code": "9f71",
+      "slot": 3087,
+      "sourceOffset": 87776,
+      "rawHex": "00402020102007ff700011fc100021fc700011fc110421fc5c0003ff",
+      "sha256": "5731bb41cc293be81ce95810c5fb4809a7b2b170a8dbaae9bb5529ab8ac1671a"
+    },
+    {
+      "code": "9fab",
+      "slot": 3140,
+      "sourceOffset": 89284,
+      "rawHex": "08880bfe1088108827ff308051fe119212fe129214fe149210921096",
+      "sha256": "dfc1426fddee9b28f0d16b9d2f1a5d421c8293bb7a264e13bffb3130ef178d24"
+    },
+    {
+      "code": "9fb1",
+      "slot": 3146,
+      "sourceOffset": 89452,
+      "rawHex": "0ff808080be808080be800007fff11001f7e11221f1411081f142163",
+      "sha256": "ea8815bfde1924bcdb14a73e7ffe4ae6fd507f80df17aa26ad1472def0ba93fe"
+    },
+    {
+      "code": "9fba",
+      "slot": 3155,
+      "sourceOffset": 89712,
+      "rawHex": "102413fe102013fe7e2213fe122213fe1222100417ff11041084101c",
+      "sha256": "f5af6ac3dd10386579e01af47711fff269eb32db6878a625488551c0b88c8bb1"
+    },
+    {
+      "code": "9fc1",
+      "slot": 3162,
+      "sourceOffset": 89908,
+      "rawHex": "01fe010279fe490249fe4840488049ff7a2145310149014501f90006",
+      "sha256": "b2cfa9b1a377f652f755d5991f8979e938a1c01ad51372c03bd04133867cc37b"
+    },
+    {
+      "code": "9fc3",
+      "slot": 3164,
+      "sourceOffset": 89964,
+      "rawHex": "01fc012479fc4924492449fc48004fff792249120114010801640183",
+      "sha256": "151baa08e69f461e5ad4e9bca33e523d8ae517428084deeffab3280d701896b3"
+    },
+    {
+      "code": "9fc4",
+      "slot": 3165,
+      "sourceOffset": 89992,
+      "rawHex": "00807fff00801ffc00001ffc10041ffc02207fff00001ffc10041ffc",
+      "sha256": "c8da794afee56fd1f4e65a1ede7b79384b453cc4de0f4981d2e8fce8ffa5285e"
+    },
+    {
+      "code": "9fdd",
+      "slot": 3190,
+      "sourceOffset": 90708,
+      "rawHex": "0800087e7f42084208427f4e2240147e7f520852084a7f44084a0871",
+      "sha256": "b94af44d1643862f83484990fbddbb0a80350ec1c324750ef75eb94a674698a7"
+    },
+    {
+      "code": "a0f4",
+      "slot": 3401,
+      "sourceOffset": 96704,
+      "rawHex": "3f2401281a11040a1e7c224b42481e8e110010fc1e280210022c1cc3",
+      "sha256": "f434a91a569bf5b30cff8f522ebdb6dda9199575eb58d69ea966d8e5baa7c49d"
+    },
+    {
+      "code": "a0f8",
+      "slot": 3405,
+      "sourceOffset": 96824,
+      "rawHex": "2100110041ff222208241050218c460300001ffc122412247fff0000",
+      "sha256": "a28c4915d78e5a6f1251c0d65e23696d1a08b56ff9b469f2b6a507cfe8867897"
+    },
+    {
+      "code": "a14e",
+      "slot": 3434,
+      "sourceOffset": 97644,
+      "rawHex": "08101010201045ff2810101014fe24004a0070fe04825282488240fe",
+      "sha256": "42b311feffaf7b4d51fea8c3e073e89c1321b6095a7e9ad7b76e5aa4ad7443a3"
+    },
+    {
+      "code": "a182",
+      "slot": 3475,
+      "sourceOffset": 98816,
+      "rawHex": "04103f7e049000840ff800907fff010007f81c0867f8040807f80408",
+      "sha256": "de19421039d2218f6d9c5881148686f8b6960489d72427f1ced3efbd6e95abc2"
+    },
+    {
+      "code": "a1aa",
+      "slot": 3515,
+      "sourceOffset": 99952,
+      "rawHex": "200610f810807e8000803cff00883c88008c3c8a248a25083d082408",
+      "sha256": "3ca236936447e4051f6c9706e1c2016ae061a082db6716f32dc25c2db2b7d30f"
+    },
+    {
+      "code": "a1e6",
+      "slot": 3575,
+      "sourceOffset": 101656,
+      "rawHex": "3e3e22223e3e22223e3e200223f2221223f2221223f2241228322006",
+      "sha256": "e45a7c27d7936ce46fce073c54438250e37072606f7f1fa5b6e92af86a94572c"
+    },
+    {
+      "code": "a1e8",
+      "slot": 3577,
+      "sourceOffset": 101712,
+      "rawHex": "00823c4425ff282028c13322283424482598242c244a388923082030",
+      "sha256": "acd2dcebbd3a286f9c4639e0e364d98abd8c5224a303d11297649da44c36120b"
+    },
+    {
+      "code": "a232",
+      "slot": 3601,
+      "sourceOffset": 102400,
+      "rawHex": "0820142022205d3f00513e5222923e1022103e28282424442a823101",
+      "sha256": "7ef618d40f22282a90b60c4bb4ce086711398c101e080f66c8d383eecacf3611"
+    },
+    {
+      "code": "a259",
+      "slot": 3633,
+      "sourceOffset": 103304,
+      "rawHex": "000001ff791049fe491049fe4910491079ff480102a902a50401000e",
+      "sha256": "257a74813f8c3a17dce8c65d7868fc2d6887fe77a4d0914b7f9b811aa038c3e9"
+    },
+    {
+      "code": "a265",
+      "slot": 3639,
+      "sourceOffset": 103480,
+      "rawHex": "000003fe7a224afa4a224a524a8a4bfe480078a0429202910485007c",
+      "sha256": "d095a7eccd38f3254af7d15cd3fb9f049ed8e5fb0aae6b649f6e3ba6c631dd32"
+    },
+    {
+      "code": "a295",
+      "slot": 3682,
+      "sourceOffset": 104700,
+      "rawHex": "00801ffc02203ffe00000ff808080ff808080ff80480244a240943f9",
+      "sha256": "3c94eac9706a8371b58d3c344d0bb4a38aa3e3c4e67595640a03b3d53806c5cf"
+    },
+    {
+      "code": "a298",
+      "slot": 3685,
+      "sourceOffset": 104784,
+      "rawHex": "080008fc7f8408fc1c841afc2a8448fc0800008024402412241143f1",
+      "sha256": "b67d9a333704437d352de4ef84a5bf62b98eadb057b7644640d3529a708d1232"
+    },
+    {
+      "code": "a299",
+      "slot": 3686,
+      "sourceOffset": 104812,
+      "rawHex": "3ffc110408887fff40815441141423f20a0207f0092030c00730780f",
+      "sha256": "2024c1d682020335a8deac5c98c4529f6109c774f3e6661c3c78dee171d953be"
+    },
+    {
+      "code": "a2cc",
+      "slot": 3737,
+      "sourceOffset": 106264,
+      "rawHex": "100013df12547e5413d432543a5457df5284124c12d4132410451087",
+      "sha256": "b0528dc15fa2e9d96a1db7aa7c94d5ba6e3334f44c1d5b2b293b2dfcc2d79c78"
+    },
+    {
+      "code": "a2d8",
+      "slot": 3749,
+      "sourceOffset": 106608,
+      "rawHex": "008008fc08807fff00243fff20202fa222122a9432882319462558c3",
+      "sha256": "0191c4ce2ed46384cd129d24d6d535bb20e4e12efdbadd65c232669081a7be54"
+    },
+    {
+      "code": "a38f",
+      "slot": 3864,
+      "sourceOffset": 109876,
+      "rawHex": "080011ff209245242a481124249224004afe70100410521049ff4000",
+      "sha256": "671de7fe104331b9c5cbb164634fb7d88aaf30a8af725be4b6f63a076c30a819"
+    },
+    {
+      "code": "a3d2",
+      "slot": 3931,
+      "sourceOffset": 111784,
+      "rawHex": "200010fe10927e9204fe0892129234fe5892141012fe1010101011ff",
+      "sha256": "1badc43d55aab05ade1e7af29dd4c9037cc2ee993fa2e9b3647842acd51f62f7"
+    },
+    {
+      "code": "a3d7",
+      "slot": 3936,
+      "sourceOffset": 111924,
+      "rawHex": "20003efe242248227e222a4c2aa83e3e2a482a883eff220842084608",
+      "sha256": "d24e1d0e6f73fb4165aa0cae4a5b015a64ed2a996bacc4473fe27c25afb383ab"
+    },
+    {
+      "code": "a3e1",
+      "slot": 3946,
+      "sourceOffset": 112212,
+      "rawHex": "200a1009100879ff0108790901e9792a012a792c494849157a234a41",
+      "sha256": "04b58c036db63310ba804781b1c7fb73099eae021c74f896d28ec675d5eb984b"
+    },
+    {
+      "code": "a3e2",
+      "slot": 3947,
+      "sourceOffset": 112240,
+      "rawHex": "200610f810107e1000103dff00103c1000fe3c82248224823cfe2482",
+      "sha256": "6a0eaf7bb33162b174b8eafaa19492a10be30d9cd2a3fd74310b8513b0a80b04"
+    },
+    {
+      "code": "a442",
+      "slot": 3986,
+      "sourceOffset": 113348,
+      "rawHex": "0108209017fe004073fc120413fc220473fc120413fc22045c0003ff",
+      "sha256": "6d5458080e576c137ca7d20ff926139ff692c3575affdfd1d7569b20c495db0b"
+    },
+    {
+      "code": "a44a",
+      "slot": 3994,
+      "sourceOffset": 113572,
+      "rawHex": "000020fc108400bc78a408a40bff12013a790a490a7912036c0003ff",
+      "sha256": "9162016527e62169dcf1f982b719a18e9fb952cdde621b432b0256df17d57ebd"
+    },
+    {
+      "code": "a489",
+      "slot": 4046,
+      "sourceOffset": 115052,
+      "rawHex": "08201420223f5c4800883e7f22493e4922493e492849244b2a083008",
+      "sha256": "979e368038809f5194b72d53d9d7a4568c7969bc9372afdcfd2ee2ad9f6beac4"
+    },
+    {
+      "code": "a49a",
+      "slot": 4063,
+      "sourceOffset": 115536,
+      "rawHex": "088009f8121017fe2222322253fe506211a4165810b4135210911360",
+      "sha256": "927a48f47c772884b1d93cc15208a708229bffcaf4593b4999b75f8f630b46c5"
+    },
+    {
+      "code": "a49c",
+      "slot": 4065,
+      "sourceOffset": 115592,
+      "rawHex": "0bfe0a0013fe120223fe3250524852ff1348127e1248147e1448107f",
+      "sha256": "e8d93494f210cdc270a1cb5939bc4cb2ae44b191d6a590c253bd125c2efba4d7"
+    },
+    {
+      "code": "a4d6",
+      "slot": 4123,
+      "sourceOffset": 117248,
+      "rawHex": "4a442a442a840a047fbf11040a047fa404143f14040407847804001c",
+      "sha256": "bf63f71290d2607c19365b3872eac20059379c07af021f1c32fd0731a09e1986"
+    },
+    {
+      "code": "a4db",
+      "slot": 4128,
+      "sourceOffset": 117388,
+      "rawHex": "04102490151f7fe24454554864d4446300801ffc10841084109c0080",
+      "sha256": "a8b667fb47b2d4ff3e457a8e9a9c2274f9caeb448606daedd2e85b52fd07a39d"
+    },
+    {
+      "code": "a562",
+      "slot": 4200,
+      "sourceOffset": 119436,
+      "rawHex": "000027fe109007fe4492249207fe100013fc100027ff212442224c21",
+      "sha256": "87332ce4ac239ed3745c5179d8f8b6fc3e897551231017b4cd213831b512e342"
+    },
+    {
+      "code": "a5cb",
+      "slot": 4300,
+      "sourceOffset": 122276,
+      "rawHex": "3f3f21213f3f21213f3f20012ffd221123f1221123f122112ffd2013",
+      "sha256": "30d477ade1f299a8374440ce73dc17a3ab8a9615cf281813be9bfa6bcb7afd29"
+    },
+    {
+      "code": "a5d7",
+      "slot": 4312,
+      "sourceOffset": 122620,
+      "rawHex": "0d00311e21c221023dde20423d5e214221427fff0000080810042002",
+      "sha256": "ee586fef2ebda79c15e99cec0ddf6b89c832aa028af13a302d9d4341af96124d"
+    },
+    {
+      "code": "a5f5",
+      "slot": 4342,
+      "sourceOffset": 123476,
+      "rawHex": "088804903fff200147f2041007f000807fff02420c24741804c80707",
+      "sha256": "327f0375b7accb975ad9c53422ed7b52af6ec7c00666bc654e2359db64ad4171"
+    },
+    {
+      "code": "a638",
+      "slot": 4359,
+      "sourceOffset": 123960,
+      "rawHex": "2010104810847d0202fd3c8400843c8400fc3c48244824893c89250f",
+      "sha256": "99c4ce1fbe46d4294ec1562ef0372ed8abe0607503d4f8d9bacb0121340eca67"
+    },
+    {
+      "code": "a687",
+      "slot": 4420,
+      "sourceOffset": 125692,
+      "rawHex": "3ffe00807fff40814c9902a00c9800007fff01003ffe222222222226",
+      "sha256": "4c3ae39ab4ff8fe89ec1bb62b168ea2059b7742a921e098a533cf09eb90c82d0"
+    },
+    {
+      "code": "a69c",
+      "slot": 4441,
+      "sourceOffset": 126288,
+      "rawHex": "00803fff22082fbf22082aaa2aaa2a2b2080252022482184423e4fc2",
+      "sha256": "9f5502c4bf563967d282db079b3a594f97b8759589cc3c61b251fbc4dd02c89c"
+    },
+    {
+      "code": "a6b1",
+      "slot": 4462,
+      "sourceOffset": 126884,
+      "rawHex": "002007ff00207bfe480049fc490449fc48504fff78004bfe020203fe",
+      "sha256": "16fc2871824408478b0f53b869a109dc62e00f6dc5de561b715aa0e1f7f81f34"
+    },
+    {
+      "code": "a74b",
+      "slot": 4559,
+      "sourceOffset": 129648,
+      "rawHex": "1082104411ff7c1010fe101039ff342054f0501111da105410921331",
+      "sha256": "7fc53a90f027f64710ea5690ec52a0a5bc2b3cc30f928bdbb0d78e0ae6f03155"
+    },
+    {
+      "code": "a7f5",
+      "slot": 4718,
+      "sourceOffset": 134172,
+      "rawHex": "2010109210547e2800443c8300103d1100923caa242824443c822501",
+      "sha256": "5a6482c413c8003e57550df51be4d44b3ab201e4ae7e4b993b3e90a41be31288"
+    },
+    {
+      "code": "a7f8",
+      "slot": 4721,
+      "sourceOffset": 134256,
+      "rawHex": "201011ff10107efe00103dff00003cfe00823cfe248224fe3d022606",
+      "sha256": "7b865b2fb1a5cf9f9f6a5605e81b203d40f61d20d62c6eea49b8c27bc59762bc"
+    },
+    {
+      "code": "a7fd",
+      "slot": 4726,
+      "sourceOffset": 134396,
+      "rawHex": "100009ff09117f11017d3d1101ff3d01017d3d45257d25453d012203",
+      "sha256": "5a22243172040fa807993f740bc8f2d466eeaa6f651dedcab80078331232cbd1"
+    },
+    {
+      "code": "a845",
+      "slot": 4741,
+      "sourceOffset": 134824,
+      "rawHex": "00207c2144fa44247c2845ff44207c7e44c245427c7e28422442427e",
+      "sha256": "802aaee06dba90d8d733dc94903fef1a0162af8bf9c0badd8d10c594b875c146"
+    },
+    {
+      "code": "a847",
+      "slot": 4743,
+      "sourceOffset": 134880,
+      "rawHex": "00803ffe00803ffe22223ffe08080ff808080ff808080ff80410180c",
+      "sha256": "4262151c21cd4971f6286681be5ff72db70e6faece8a7bbddfb452ac7561157f"
+    },
+    {
+      "code": "a8dc",
+      "slot": 4881,
+      "sourceOffset": 138808,
+      "rawHex": "00103b942a923b9f00703f9224923f9424943f8804087fd5042504c3",
+      "sha256": "394822a8641c3ea2f2385046704678352d9e791f70baf8b8d4357ffb56b8eafd"
+    },
+    {
+      "code": "a99c",
+      "slot": 5005,
+      "sourceOffset": 142336,
+      "rawHex": "000037f6241225d2341625d22552355625d224127fff040808043002",
+      "sha256": "dad1a0b0697244eb3f62154d42590d8ed4b543d9b7b6c06111396b5956e1edea"
+    },
+    {
+      "code": "a9b4",
+      "slot": 5029,
+      "sourceOffset": 143016,
+      "rawHex": "1000087e7f422242147e7f42087e7f4208421c7e2a24482508450987",
+      "sha256": "0e0b18fc7132d6a0a8180418a732362502ca3d8bdb1d73ddf319bc7e104b7a08"
+    },
+    {
+      "code": "a9f1",
+      "slot": 5090,
+      "sourceOffset": 144748,
+      "rawHex": "002078504888510462fb54004bde4a524a524bde7108418c42524c21",
+      "sha256": "c5a435d3b0932d94a3f7b9d9f8b1106981cea5656c9e820f9722bcc0074f0da5"
+    },
+    {
+      "code": "ab69",
+      "slot": 5335,
+      "sourceOffset": 151720,
+      "rawHex": "2102120213c27e5f03c23a4203d23a4a07ea384228c229423e4228c6",
+      "sha256": "666e042719b761dd327693c9d1c7dd1be78819081e896f72e2c269953210ae9f"
+    },
+    {
+      "code": "ab85",
+      "slot": 5358,
+      "sourceOffset": 152372,
+      "rawHex": "07fe249217fe000077fe100013fc220473fc1191128a24a458c207ff",
+      "sha256": "158c513fa6e59c287dc2e61baa52724f07baf2fcb100a68d42d4c7d9dfedb196"
+    },
+    {
+      "code": "abf0",
+      "slot": 5465,
+      "sourceOffset": 155416,
+      "rawHex": "202810fe10aa7efe04aa08fe100031ff580014fe108210fe104411ff",
+      "sha256": "59669d3a9bff0d7a6760d4e928a5d2d61eb88d0bd8a03e324ec0f70eb79ee2c5"
+    },
+    {
+      "code": "ad34",
+      "slot": 5671,
+      "sourceOffset": 161280,
+      "rawHex": "00827c4445ff45117d93455545117dff440044fe7c8208fe248242fe",
+      "sha256": "57bbe720455c8a0128790543a5cac3772524dc1b1fb2e14ef56d97adbb46793b"
+    },
+    {
+      "code": "ad8b",
+      "slot": 5740,
+      "sourceOffset": 163236,
+      "rawHex": "00807fff40211f7c04101f7c04923ffe08080ff808080ff80410180c",
+      "sha256": "66ef07bd8b594d1d45fb7f4b832fe6c4686bf48693296f302cd91b60427630a3"
+    },
+    {
+      "code": "adaf",
+      "slot": 5776,
+      "sourceOffset": 164260,
+      "rawHex": "080411f43d4425f735182df025477ff0240034fe2caa24aa44aa4dff",
+      "sha256": "d9d04443f5fdfa287ce34657f9e465e30d05e0f409d871da166b91a67be4b618"
+    },
+    {
+      "code": "adbf",
+      "slot": 5792,
+      "sourceOffset": 164716,
+      "rawHex": "1420773e14243f5455081d1402227fff00000ff800000ff808080ff8",
+      "sha256": "0d858772ce79b1dfb2eb0778687db2f50ee405375dafd8be70cebc4e75330696"
+    },
+    {
+      "code": "ade0",
+      "slot": 5825,
+      "sourceOffset": 165656,
+      "rawHex": "1408179414227fc12abe2a80358020bf3f812a822a94358820843f84",
+      "sha256": "cd061650399a98cc9819b1eecabbe843fb9dcb460d4dcc2e17832929bd6b1538"
+    },
+    {
+      "code": "ae84",
+      "slot": 5921,
+      "sourceOffset": 168384,
+      "rawHex": "0a107b900a103b902abf3ba9144a3f8864083f1424143f2224223f41",
+      "sha256": "102d7b6aaa06eeb7075f1cc2ee28ef4e4a80a1e60fa5dcd6f4dfe635342d3bd6"
+    },
+    {
+      "code": "ae90",
+      "slot": 5933,
+      "sourceOffset": 168728,
+      "rawHex": "7e1025ff3c2024fe3caa24aa7cfe0c0075ff14207c5215417d45063c",
+      "sha256": "5b908fa247554fba8624163b2e0243068ebaf2391873e09970853d5d460250f3"
+    },
+    {
+      "code": "aee8",
+      "slot": 6021,
+      "sourceOffset": 171232,
+      "rawHex": "101009ff08aa7eee00443dff00443cfe00443dff242924ca3d542463",
+      "sha256": "4846b3dffe85b1481a44fc613ca66dde9f8b510550a5f99edab6693d7af207f1"
+    }
+  ],
+  "messageGroups": {
+    "service-entry": [
+      "0092",
+      "0093"
+    ],
+    "gift": [
+      "0141",
+      "0142",
+      "0143",
+      "0144",
+      "0145",
+      "014a",
+      "014b"
+    ],
+    "information-resource-window": [
+      "018e",
+      "018f",
+      "0190",
+      "0191",
+      "0192",
+      "0193",
+      "0194",
+      "0195",
+      "0196",
+      "0197",
+      "0198"
+    ],
+    "appointment": [
+      "0215",
+      "0216",
+      "0217",
+      "0218",
+      "0219",
+      "021a"
+    ]
+  },
+  "limitations": [
+    "Resource prerequisite only; no Player/render/input/layout acceptance",
+    "MENU headers, spaces, all span bytes and source NUL retained",
+    "MESSAGE includes its source NUL; no printf/Unicode conversion",
+    "Information 018f..0192 are opaque neighboring resources, not a 26F2F contract",
+    "ASCII/control bytes retained, not replaced with invented PAT glyphs",
+    "PAT glyphs are exact 28-byte MSB-left 16x14 bitmaps; group padding not rendered",
+    "No original execution, save/cache access or sea/minigame helpers"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+    "kind":  "user-authorized-windows-default-compatibility",
+    "originalRom":  false,
+    "code":  37,
+    "fontFamily":  "宋体",
+    "fontSize":  9,
+    "raster":  "covered-ink normalize8x8; double rows for8x16",
+    "sha256":  "b5d9b53131044d62d30c4a3acb217436a28bd32aa6a73e87675d5c9be57d35fd",
+    "bytes":  8,
+    "nonzeroRows":  5
+}

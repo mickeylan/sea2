@@ -1,0 +1,21 @@
+"""Local source-only ready0 callback/5891 literal invariants, not daily acceptance."""
+from pathlib import Path
+import struct,hashlib
+root=Path('Builds/PortEntryEvidence')
+assert struct.unpack('<9H',(root/'PortDailyReadyDependencies/b89c.bin').read_bytes())==(408,408,664,358,342,342,342,1686,1606)
+a=(root/'PortDailyArrivalHelpers/5a7b.bin').read_bytes()+(root/'PortDailyReadyDependencies/5a7b-tail.bin').read_bytes()
+assert len(a)==0x5b9d-0x5a7b and a[-5:]==bytes.fromhex('5e8be55dcb')
+assert struct.unpack_from('<10H',a,0x5abc-0x5a7b)==(0x5b88,0x5ad0,0x5ad0,0x5b98,0x5b00,0x5adc,0x5adc,0x5b98,0x5b72,0x5b88)
+assert a[0x5b88-0x5a7b:0x5b98-0x5a7b]==bytes.fromhex('8b1e7cbd8a57262af6b8ff000ee8f9fc')
+b=(root/'PortDailyReadyDependencies/83f9.bin').read_bytes();assert b[0x8433-0x83f9:0x843f-0x83f9]==bytes.fromhex('8b5efe806729fe5f8be55dcb')
+c=(root/'PortDailyDestinationOwner/5891.bin').read_bytes();assert len(c)==200 and c[-5:]==bytes.fromhex('5e8be55dcb')
+assert c[0x594b-0x5891:0x5954-0x5891]==bytes.fromhex('c7470c0040806729cf')
+d=(root/'PortDailyDestinationPredicate/57be.bin').read_bytes();assert len(d)==211 and d[-6:]==bytes.fromhex('5e5f8be55dcb')
+e=(root/'PortDailyDestinationWrapper/5959.bin').read_bytes();assert len(e)==290 and e[0x5a1a-0x5959:0x5a1f-0x5959]==bytes.fromhex('5e8be55dcb')
+assert e[0x5a11-0x5959:0x5a1a-0x5959]==bytes.fromhex('c7440c0040806429cf')
+assert e[0x59a3-0x5959:0x59a9-0x5959]==bytes.fromhex('2bc00ee8e8fe')
+g=(root/'PortDailyGoodsClassifier/468e.bin').read_bytes();assert g[:35]==bytes.fromhex('558bec50562bf683fe0a7d108a46fe38848407770346ebef8bc6eb022bc05e8be55dcb')
+f=(root/'PortDailyArrivalOwners/5eb8.bin').read_bytes()
+assert f[0x5f6f-0x5eb8:0x5f7c-0x5eb8]==bytes.fromhex('8bd0b8e8039a7c4d00008946fa')
+assert f[0x5fbd-0x5eb8:0x5fd4-0x5eb8]==bytes.fromhex('0147248a46f88b1e7cbd8847218b46fa8b1e7cbd894722')
+print('PASS local exact B89C9words/5A7Bjoined290B+10jumpcases/5891outbound4000-29CF/83F9hullclear/57BEfullRET/5959fallback/468Eunsigned-threshold35B/5EB8LOW16-before-min1000+economic-publication; NOT daily/host/naturalexpiry')

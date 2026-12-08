@@ -1,0 +1,19 @@
+{
+  "sha256": "e356a0e46deeb9f6fe468ae0d3fcea23ba07fc0398302ab48ec5e9db96c8cd0b",
+  "bytes": 673,
+  "glyphs": 20,
+  "records": [
+    {
+      "id": 1,
+      "start": 152,
+      "end": 172,
+      "raw": "080292d5953192f49ed40094729d6b9dc49fdd00"
+    },
+    {
+      "id": 4,
+      "start": 220,
+      "end": 253,
+      "raw": "0c03a5d79c8d9bbf9845a1e69ee5009bbfa0aa9361995398f8009ff22020a4d300"
+    }
+  ]
+}

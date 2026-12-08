@@ -1,0 +1,23 @@
+{
+  "bytes": 232,
+  "sha256": "ad79433782cd6a2a5ef7d9da1def0e4b41c8acb91af07a3a0b5f934fb0ff14a4",
+  "glyphs": 6,
+  "records": [
+    {
+      "address": 45228,
+      "raw": "9361995398f8"
+    },
+    {
+      "address": 45235,
+      "raw": "946da357a0aa"
+    },
+    {
+      "address": 45242,
+      "raw": "252d313473202533642525"
+    },
+    {
+      "address": 45254,
+      "raw": "2a"
+    }
+  ]
+}

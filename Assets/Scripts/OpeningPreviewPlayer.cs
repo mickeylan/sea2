@@ -28,6 +28,19 @@ namespace Sea2.Prototype
         private readonly int[] checkpoints = { 330, 1000, 2100, 3500, 4225 };
         private readonly string[] captureNames = { "logo", "logo-signature", "production", "series", "finished" };
         private byte[] bundle;
+        private AudioSource conditionalAudio;
+        private AudioClip conditionalClip;
+        private double audioStart;
+        private bool audioSmoke, audioSmokeFinished;
+        private readonly object audioProbeLock = new object();
+        private long audioSamples, audioNonzero;
+        private float audioPeak;
+        private const string ConditionalAudioFlag = "-sea2OpeningConditionalAudio";
+        private const string ConditionalWavSha = "aa5070a99366caf5c614ba80a5c6b6c478fb47bebf48dfffd64c9235527a840b";
+        private static double PreviewSeconds
+        {
+            get { return OpeningPreviewSequence.TotalInterrupts * 4096.0 / OpeningPreviewClock.NominalPitInput; }
+        }
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
         private static void InstallExplicitPreview()
@@ -51,7 +64,14 @@ namespace Sea2.Prototype
             try
             {
                 string[] args = Environment.GetCommandLineArgs();
+                bool withAudio = Array.IndexOf(args, ConditionalAudioFlag) >= 0;
+                audioSmoke = Array.IndexOf(args, "-sea2OpeningAudioSmoke") >= 0;
+                if (audioSmoke && !withAudio)
+                    throw new ArgumentException("Audio smoke requires explicit conditional audio flag.");
                 int index = Array.IndexOf(args, "-sea2OpeningPreviewSmokeDir");
+                // The existing smoke contract proves silent pixels only, not audio.
+                if (withAudio && index >= 0)
+                    throw new ArgumentException("Conditional audio requires a separate audio validation; silent smoke mode is incompatible.");
                 if (index >= 0)
                 {
                     if (index + 1 >= args.Length) throw new ArgumentException("Missing preview smoke directory");
@@ -70,10 +90,47 @@ namespace Sea2.Prototype
                 camera.backgroundColor = Color.black;
                 camera.cullingMask = 0;
                 Application.targetFrameRate = 60;
+                if (withAudio) LoadConditionalAudio();
                 Restart();
-                Debug.Log("Sea2 explicit silent opening preview: FILE palettes/NORMAL,raw640x480,nominal PIT1193182/4096; NOT full intro/display/music/native-input proof");
+                Debug.Log(withAudio
+                    ? "Sea2 conditional audio fragment preview: SHA-locked offline YM3812 WAV prefix; scheduled DSP clock; engineering cut at4225IRQs; NOT full intro/original-runtime/audio-output proof"
+                    : "Sea2 explicit silent opening preview: FILE palettes/NORMAL,raw640x480,nominal PIT1193182/4096; NOT full intro/display/music/native-input proof");
             }
             catch (Exception error) { Debug.LogException(error); Application.Quit(1); }
+        }
+
+        private void LoadConditionalAudio()
+        {
+            // Reuse the delivered artifact, never execute a renderer or original at runtime.
+            // Windows layout: Builds/Windows/Sea2_Data -> Builds/OpeningAudio.
+            string builds = Application.isEditor
+                ? Path.Combine(Application.dataPath, "..", "Builds")
+                : Path.Combine(Application.dataPath, "..", "..");
+            string path = Path.GetFullPath(Path.Combine(builds, "OpeningAudio",
+                "opening-scene-lifetime-conditional-ym3812.wav"));
+            if (new FileInfo(path).Length != 16126354)
+                throw new InvalidDataException("Conditional opening WAV length mismatch.");
+            byte[] wav = File.ReadAllBytes(path);
+            if (Sha(wav) != ConditionalWavSha)
+                throw new InvalidDataException("Conditional opening WAV identity mismatch.");
+            // Exact SHA pins the Python wave writer's 44-byte PCM16 mono header,
+            // 48000Hz and 8063155 frames. This is not a general WAV decoder.
+            int frames = (int)Math.Ceiling(PreviewSeconds * 48000);
+            float[] samples = new float[frames];
+            for (int i = 0; i < frames; i++)
+            {
+                int offset = 44 + 2 * i;
+                samples[i] = unchecked((short)(wav[offset] | (wav[offset + 1] << 8))) / 32768f;
+            }
+            conditionalClip = AudioClip.Create("Conditional opening fragment NOT full intro", frames, 1, 48000, false);
+            if (!conditionalClip.SetData(samples, 0))
+                throw new InvalidOperationException("Conditional opening PCM upload failed.");
+            conditionalAudio = gameObject.AddComponent<AudioSource>();
+            conditionalAudio.playOnAwake = false;
+            conditionalAudio.loop = false;
+            conditionalAudio.spatialBlend = 0;
+            conditionalAudio.clip = conditionalClip;
+            if (FindObjectOfType<AudioListener>() == null) gameObject.AddComponent<AudioListener>();
         }
 
         private void Restart()
@@ -82,6 +139,13 @@ namespace Sea2.Prototype
             clock = new OpeningPreviewClock();
             RefreshPixels();
             watch.Restart();
+            if (conditionalAudio != null)
+            {
+                conditionalAudio.Stop();
+                audioStart = AudioSettings.dspTime + 0.1;
+                conditionalAudio.PlayScheduled(audioStart);
+                conditionalAudio.SetScheduledEndTime(audioStart + PreviewSeconds);
+            }
         }
 
         private void Update()
@@ -92,12 +156,47 @@ namespace Sea2.Prototype
                 if (Input.GetKeyDown(KeyCode.Escape)) { Application.Quit(0); return; }
                 if (Input.GetKeyDown(KeyCode.R)) { Restart(); return; }
             }
-            int count = clock.AdvanceTo(watch.Elapsed.TotalSeconds);
+            double elapsed = conditionalAudio == null ? watch.Elapsed.TotalSeconds
+                : Math.Max(0, AudioSettings.dspTime - audioStart);
+            int count = clock.AdvanceTo(elapsed);
             if (sequence.AdvanceInterrupts(count) != count)
                 throw new InvalidOperationException("Preview clock exceeded modeled fragment budget");
             if (count != 0) RefreshPixels();
+            if (audioSmoke && !audioSmokeFinished && elapsed >= PreviewSeconds + 0.5)
+            {
+                audioSmokeFinished = true;
+                long samples, nonzero; float peak;
+                lock (audioProbeLock) { samples = audioSamples; nonzero = audioNonzero; peak = audioPeak; }
+                bool passed = sequence.ElapsedInterrupts == 4225 && samples > 48000 &&
+                    nonzero > 48000 && peak > 0.001f && peak < 1 && !conditionalAudio.isPlaying;
+                Debug.Log((passed ? "PASS" : "FAIL") + " Sea2 conditional opening audio smoke: irq=" +
+                    sequence.ElapsedInterrupts + " dspSamples=" + samples + " nonzero=" + nonzero +
+                    " peak=" + peak.ToString("R", System.Globalization.CultureInfo.InvariantCulture) +
+                    " stopped=" + !conditionalAudio.isPlaying +
+                    "; sourceSha=" + ConditionalWavSha + "; mixer callback evidence only, NOT speaker capture/full intro");
+                Application.Quit(passed ? 0 : 1);
+            }
             if (smokeDirectory != null && !capturing && captureIndex < checkpoints.Length &&
                 sequence.ElapsedInterrupts >= checkpoints[captureIndex]) StartCoroutine(CaptureLiveCheckpoint());
+        }
+
+        // Unity audio thread: inspect the actual source mixer buffer without changing it.
+        // Do not call Unity APIs, allocate buffers, or claim this measures speakers.
+        private void OnAudioFilterRead(float[] data, int channels)
+        {
+            long nonzero = 0; float peak = 0;
+            for (int i = 0; i < data.Length; i++)
+            {
+                float value = Math.Abs(data[i]);
+                if (value > 0) nonzero++;
+                if (value > peak) peak = value;
+            }
+            lock (audioProbeLock)
+            {
+                audioSamples += data.Length;
+                audioNonzero += nonzero;
+                if (peak > audioPeak) audioPeak = peak;
+            }
         }
 
         private static string Sha(byte[] data)
@@ -143,12 +242,17 @@ namespace Sea2.Prototype
                 titleStyle.normal.textColor = Color.white;
                 noticeStyle = new GUIStyle(titleStyle) { fontSize = 17 };
             }
-            GUI.Label(new Rect(20, 10, Screen.width - 40, 36), text.Get(TextIds.OpeningPreviewTitle), titleStyle);
-            GUI.Label(new Rect(20, 50, Screen.width - 40, 64), text.Get(TextIds.OpeningPreviewNotice), noticeStyle);
+            GUI.Label(new Rect(20, 10, Screen.width - 40, 36), conditionalAudio == null
+                ? text.Get(TextIds.OpeningPreviewTitle) : "开场片段预览 · 条件合成音乐 · 非完整1:1", titleStyle);
+            GUI.Label(new Rect(20, 50, Screen.width - 40, 64), conditionalAudio == null
+                ? text.Get(TextIds.OpeningPreviewNotice)
+                : "仅三段原图；使用已交付条件YM3812音频的开头，画面结束即工程截断。共用DSP时钟，不证明原机入口、显示比例或完整开场。", noticeStyle);
             GUI.DrawTexture(PreviewRect(), image, ScaleMode.StretchToFill, false);
             GUI.Label(new Rect(20, Screen.height - 80, Screen.width - 40, 32), text.Get(TextIds.OpeningPreviewControls), noticeStyle);
             if (sequence.Segment == OpeningPreviewSegment.Complete)
-                GUI.Label(new Rect(20, Screen.height - 44, Screen.width - 40, 38), text.Get(TextIds.OpeningPreviewFinished), noticeStyle);
+                GUI.Label(new Rect(20, Screen.height - 44, Screen.width - 40, 38), conditionalAudio == null
+                    ? text.Get(TextIds.OpeningPreviewFinished)
+                    : "三段预览结束，条件音乐已工程截断；后续画面、自然收尾与菜单衔接未验收。", noticeStyle);
         }
 
         private bool WriteRenderedCheckpoint(string path)
@@ -200,6 +304,8 @@ namespace Sea2.Prototype
         private void OnDestroy()
         {
             SceneManager.sceneLoaded -= DisableOrdinaryFrontend;
+            if (conditionalAudio != null) conditionalAudio.Stop();
+            if (conditionalClip != null) Destroy(conditionalClip);
             if (image != null) Destroy(image);
             if (font != null) Destroy(font);
         }

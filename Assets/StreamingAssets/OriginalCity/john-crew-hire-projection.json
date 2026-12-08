@@ -1,0 +1,62 @@
+{
+  "bytes": 12374,
+  "sha256": "cf15080557348ea8b77589100e29c73d6410075b57810ff518859db171fcf466",
+  "rankTitle": {
+    "player": 0,
+    "rank": 0,
+    "ds": 2090,
+    "fileOffset": 252794,
+    "bytesThroughNul": 1,
+    "raw": ""
+  },
+  "defaultName": "99fba994",
+  "graph": {
+    "id": 33,
+    "pointerOffset": 132,
+    "pointers": "0003f9870004029a",
+    "start": 260487,
+    "end": 262810,
+    "rawSha256": "2fe7e3d30407214239f12f4e2288ca0e8610d2b90bc6faf9de75150e3476c2d7",
+    "width": 128,
+    "height": 96,
+    "pixelsSha256": "8ab6834f9867ab3377f39203d8fc13f925fd09683bcac6a2eae179933d288c11",
+    "independentPixels": 12288,
+    "independentStats": {
+      "literal_40": 54,
+      "literal_78": 27,
+      "literal_68": 31,
+      "literal_38": 497,
+      "horizontal_copy": 282,
+      "literal_60": 32,
+      "literal_58": 41,
+      "literal_48": 47,
+      "vertical_copy": 125,
+      "literal_50": 46,
+      "literal_70": 30,
+      "literal_18": 16,
+      "literal_20": 19,
+      "literal_00": 11,
+      "literal_08": 1,
+      "literal_30": 7
+    }
+  },
+  "glyphs": [
+    {
+      "code": 39419,
+      "offset": 59476,
+      "bytes": 28,
+      "sha256": "87e774693440b9aab7aecfbb7ff41af9c4c96165278e5c3347192c08433949a4"
+    },
+    {
+      "code": 43412,
+      "offset": 142104,
+      "bytes": 28,
+      "sha256": "f06b4175f418969daa2a6df87f328e8782f4931a3cd5b9f774b318e2a5e4cd58"
+    }
+  ],
+  "limits": [
+    "Only measured player0/rank0/type5/captain0 and authenticated default John name",
+    "No live eligibility or DS/RNG mutation",
+    "Indexed prerequisite NOT595B UI or actual hire certification"
+  ]
+}

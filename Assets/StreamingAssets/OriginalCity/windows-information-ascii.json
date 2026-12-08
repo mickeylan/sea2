@@ -1,0 +1,30 @@
+{
+    "kind":  "user-authorized-windows-default-compatibility-fallback",
+    "originalRom":  false,
+    "scope":  "869F numeric clock/date/information; not full entry certification",
+    "fontFamily":  "宋体",
+    "fontSize":  9,
+    "fontUnit":  "Point",
+    "raster":  "System.Drawing SingleBitPerPixelGridFit; covered-ink normalize8x8; rows doubled8x16",
+    "sha256":  "beb9584d0d61071407637794c7747f3b70aff19a5fdedafaadebf20fa4fad3e6",
+    "codes":  [
+                  32,
+                  45,
+                  46,
+                  48,
+                  49,
+                  50,
+                  51,
+                  52,
+                  53,
+                  54,
+                  55,
+                  56,
+                  57,
+                  58,
+                  65,
+                  77,
+                  80
+              ],
+    "purchaseBankUnchangedSha256":  "4b35ce63cfbc1fff42abdce7d31424ddd123097ad202c7210914e7b55ea31077"
+}

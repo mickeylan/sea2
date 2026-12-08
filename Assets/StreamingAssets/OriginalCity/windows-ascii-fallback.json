@@ -1,0 +1,23 @@
+{
+    "kind":  "user-authorized-windows-default-compatibility-fallback",
+    "originalRom":  false,
+    "fontFamily":  "宋体",
+    "fontSize":  9,
+    "fontUnit":  "Point",
+    "raster":  "System.Drawing SingleBitPerPixelGridFit; covered-ink normalize8x8; consumers double rows8x16",
+    "sha256":  "4b35ce63cfbc1fff42abdce7d31424ddd123097ad202c7210914e7b55ea31077",
+    "codes":  [
+                  32,
+                  45,
+                  48,
+                  49,
+                  50,
+                  51,
+                  52,
+                  53,
+                  54,
+                  55,
+                  56,
+                  57
+              ]
+}
